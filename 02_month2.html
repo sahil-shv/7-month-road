@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="month-section">
+<div class="month-banner">
+  <div class="month-num">Month 2 of 7</div>
+  <h2>Build real things</h2>
+  <div class="month-desc">Like going from reading cookbooks to actually cooking. You move from solving puzzles to writing code that runs, connects to a database, and lives in a container.</div>
+</div>
+
+<div class="intro-text">
+This month introduces the two skills that turn "I can solve LeetCode problems" into "I can build software": data structures that mirror how real systems are organized (linked lists, trees), and containerization (Docker), which is how virtually every modern application is packaged and deployed. By the end of the month you'll have a working API with a database, running inside Docker.
+</div>
+
+<!-- WEEK 5 -->
+<div class="week-header">
+  <h3>Week 5 &mdash; Stacks, queues, and linked lists</h3>
+  <div class="week-theme">Goal: master pointer manipulation &mdash; the hardest conceptual jump in DSA so far</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Stacks &amp; Queues (Monotonic patterns)</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">20 problems</span>
+  </div>
+  <div class="why-it-matters">
+    Monotonic stacks solve an entire family of "next greater/smaller element" problems in O(n) that look like they need O(n&sup2;). This pattern shows up disguised in many medium-difficulty interview questions.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Monotonic increasing/decreasing stacks</li>
+    <li>Next Greater Element pattern and its variants</li>
+    <li>Queue-based BFS groundwork (used heavily in week 6 and month 3)</li>
+    <li>Using <code>Deque</code> in Java for both stack and queue roles</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (20 total)</div>
+    <ul>
+      <li>LC 20, 155, 739, 84, 42 &mdash; core stack set</li>
+      <li>LC 853, 901, 232, 622 &mdash; queue-based</li>
+      <li>LC 1944, 496, 503, 1438 &mdash; monotonic stack variants</li>
+      <li>Remaining 7: NeetCode "Stack" module</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Linked Lists</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">15 problems</span>
+  </div>
+  <div class="why-it-matters">
+    Linked list problems test whether you can hold multiple pointers in your head simultaneously without losing track of references. This skill directly translates to understanding how databases (linked indexes), file systems, and memory allocators work under the hood.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Singly vs doubly linked lists, dummy head technique</li>
+    <li>Reversal (iterative and recursive)</li>
+    <li>Fast/slow pointer cycle detection (Floyd's algorithm)</li>
+    <li>Merging two sorted lists</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (15 total)</div>
+    <ul>
+      <li>LC 206, 21, 141, 19, 142 &mdash; core set</li>
+      <li>LC 234, 138, 2, 143 &mdash; structural transforms</li>
+      <li>Remaining 6: NeetCode "Linked List" module</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- WEEK 6 -->
+<div class="week-header">
+  <h3>Week 6 &mdash; Trees &amp; hierarchies</h3>
+  <div class="week-theme">Goal: fluent recursive and iterative traversal &mdash; the foundation for graphs in month 3</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Binary Trees &amp; Binary Search Trees</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Medium&ndash;High</span>
+    <span class="pill pill-gray">30 problems</span>
+  </div>
+  <div class="why-it-matters">
+    Trees are everywhere: file systems, JSON/XML structures, database indexes (B-Trees from month 1's SQL work), and the DOM in every webpage. Recursion clicks for most students here &mdash; once it does, graphs (month 3) become far easier because a graph is just a tree that's allowed to have cycles.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Traversals: inorder, preorder, postorder (recursive AND iterative with a stack)</li>
+    <li>BFS level-order traversal using a queue</li>
+    <li>BST properties: insert, delete, search, validate</li>
+    <li>Tree construction from traversal arrays</li>
+    <li>Lowest Common Ancestor pattern</li>
+    <li>Tree diameter / height / balance checking</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">NeetCode "Trees" playlist (YouTube)</span> &mdash; visual explanations of every pattern below</li>
+    <li><span class="res-name">"Visualgo.net" tree visualizer</span> &mdash; step through BST operations visually before coding them</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (30 total)</div>
+    <ul>
+      <li>LC 104, 100, 226, 572, 235 &mdash; core BST/tree set</li>
+      <li>LC 102, 199, 230, 105, 124 &mdash; traversal-heavy</li>
+      <li>LC 98, 543, 110, 297, 1448 &mdash; validation &amp; properties</li>
+      <li>Remaining 15: NeetCode "Trees" module, complete in order</li>
+    </ul>
+  </div>
+</div>
+
+<!-- WEEK 7 -->
+<div class="week-header">
+  <h3>Week 7 &mdash; Docker &amp; containerization</h3>
+  <div class="week-theme">Goal: package any application so it runs identically anywhere</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Docker core concepts &amp; image building</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">2&ndash;3 days</span>
+  </div>
+  <div class="why-it-matters">
+    Docker is like putting your project in a lunchbox &mdash; it works the same whether opened at home, at a friend's, or on a cloud server. Every cloud deployment from month 3 onward assumes Docker familiarity.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Images vs containers, the layer caching model</li>
+    <li>Writing a Dockerfile: FROM, COPY, RUN, CMD, EXPOSE</li>
+    <li>Volumes for persistent data</li>
+    <li>Port mapping and container networking basics</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Docker official "Get Started" guide (docs.docker.com)</span> &mdash; follow end to end</li>
+    <li><span class="res-name">"Docker for Beginners" &mdash; TechWorld with Nana (YouTube)</span> &mdash; best single video walkthrough</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Write a Dockerfile for a basic Python script that prints "Hello from inside Docker"</li>
+      <li>Build the image, run it, confirm it works without Python installed on the host</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Multi-stage builds &amp; Docker Compose</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">2 days</span>
+  </div>
+  <div class="why-it-matters">
+    Multi-stage builds keep production images small (faster deploys, smaller attack surface). Docker Compose lets you run your app + database + cache together with one command &mdash; exactly what you'll need for month 2's API project.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Multi-stage Dockerfiles: separate build and runtime stages</li>
+    <li>Minimal base images: Alpine, distroless</li>
+    <li>docker-compose.yml: defining multiple services</li>
+    <li>Private networks between containers (service name as hostname)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Docker Compose official docs &mdash; "Quickstart"</span></li>
+    <li><span class="res-name">"Multi-stage builds" &mdash; Docker docs official guide</span></li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Write a multi-stage Dockerfile that builds a Python app in one stage and runs it in a slim image in another</li>
+      <li>Write docker-compose.yml with two services: a Python app and a PostgreSQL container, connected via a private network</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- WEEK 8 -->
+<div class="week-header">
+  <h3>Week 8 &mdash; Your first real API</h3>
+  <div class="week-theme">Goal: build, run, and containerize a working backend with a database</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">FastAPI: routes, Pydantic models, and database integration</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Low&ndash;Medium</span>
+    <span class="pill pill-gray">Time: 5 days</span>
+  </div>
+  <div class="why-it-matters">
+    An API is like a waiter: the frontend asks for something, the API goes to the database (the kitchen), and brings back the result. FastAPI is the standard for new Python backends in 2026 &mdash; async by default, automatic docs, and pairs perfectly with the AI work coming in month 3.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>FastAPI routing: GET, POST, PUT, DELETE endpoints</li>
+    <li>Pydantic models: request/response validation</li>
+    <li>Path parameters, query parameters, request bodies</li>
+    <li>Connecting to PostgreSQL with SQLAlchemy (or SQLModel)</li>
+    <li>Async endpoints with <code>async def</code></li>
+    <li>Automatic interactive docs via <code>/docs</code> (Swagger UI)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">FastAPI official tutorial (fastapi.tiangolo.com/tutorial)</span> &mdash; the best-written framework docs in the Python ecosystem, follow start to finish</li>
+    <li><span class="res-name">SQLModel official docs</span> &mdash; combines SQLAlchemy + Pydantic, simplifies the database layer significantly</li>
+    <li><span class="res-name">"FastAPI Crash Course" &mdash; freeCodeCamp (YouTube)</span> &mdash; for a visual walkthrough alongside the docs</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable / practice project</div>
+    <ul>
+      <li>Build a To-Do List API: full CRUD (create, read, update, delete tasks) with a PostgreSQL backend</li>
+      <li>Each task has: id, title, description, completed (boolean), created_at</li>
+      <li>Add input validation via Pydantic (e.g. title cannot be empty)</li>
+      <li>Containerize the whole thing with the docker-compose.yml from week 7 (FastAPI app + Postgres)</li>
+      <li>Test every endpoint using the auto-generated <code>/docs</code> Swagger UI</li>
+    </ul>
+  </div>
+</div>
+
+<div class="note-box">
+  <span class="note-title">Clean code management (ongoing habit, starts now)</span>
+  Every repo from this point forward should have a <code>.gitignore</code> (never commit <code>node_modules</code>, <code>__pycache__</code>, or <code>.env</code>) and a <code>.env.example</code> file showing required environment variables without real secrets. Scan your git history before pushing &mdash; once a secret is committed, it's in the history forever unless you rewrite it.
+</div>
+
+<div class="goal-box">
+  <div class="goal-title">End of month 2 &mdash; checkpoint</div>
+  <div class="goal-desc">
+    65 more DSA problems solved (110 total: 45 from month 1 + 65 this month). A working To-Do List API with full CRUD, PostgreSQL database, running inside Docker via docker-compose. Clean READMEs on all repos with setup instructions. No secrets in git history. This API becomes the backend foundation you'll extend with AI features in month 3.
+  </div>
+</div>
+
+</div>
+</body>
+</html>

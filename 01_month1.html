@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="month-section">
+<div class="month-banner">
+  <div class="month-num">Month 1 of 7</div>
+  <h2>Language foundations &amp; tooling</h2>
+  <div class="month-desc">Like learning your ABCs before writing sentences. No big projects yet &mdash; get every core tool working so months 2&ndash;7 move fast.</div>
+</div>
+
+<div class="intro-text">
+This month builds the foundation everything else depends on. Java replaces C++ for your primary DSA language &mdash; Java is widely used in product-company interviews, has a massive ecosystem (Spring Boot, Android), and its collections framework maps cleanly to almost every interview pattern. Python is added as a second language because it is the language the AI stack (months 3, 5, 7) runs on. By the end of this month you should be comfortable solving the same problem in both languages.
+</div>
+
+<!-- WEEK 1 -->
+<div class="week-header">
+  <h3>Week 1 &mdash; Java collections &amp; DSA sprint</h3>
+  <div class="week-theme">Goal: master Java's built-in data structures well enough to use them instinctively in interviews</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Java Collections Framework (ArrayList, HashMap, HashSet, Stack, Deque, PriorityQueue)</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Medium</span>
+    <span class="pill pill-gray">Time: 4&ndash;5 days</span>
+  </div>
+  <div class="why-it-matters">
+    Every DSA problem you solve depends on picking the right container. <code>ArrayList</code> for dynamic arrays, <code>HashMap</code> for O(1) lookups and frequency counting, <code>HashSet</code> for deduplication, <code>Deque</code> as both stack and queue (avoid the legacy <code>Stack</code> class), and <code>PriorityQueue</code> for heap-based problems. Interviewers expect you to reach for these without hesitation &mdash; fumbling with syntax mid-interview costs more than not knowing the algorithm.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li><code>ArrayList&lt;Integer&gt;</code>: add, get, set, remove, sort with <code>Collections.sort()</code> and custom comparators</li>
+    <li><code>HashMap&lt;K,V&gt;</code>: put, get, getOrDefault, containsKey, iterating with entrySet</li>
+    <li><code>HashSet&lt;Integer&gt;</code>: add, contains, for deduplication and existence checks</li>
+    <li><code>Deque&lt;Integer&gt;</code> (via <code>ArrayDeque</code>): push/pop/peek for stack; offer/poll for queue</li>
+    <li><code>PriorityQueue&lt;Integer&gt;</code>: default min-heap, custom comparator for max-heap</li>
+    <li>Autoboxing pitfalls: <code>Integer</code> vs <code>int</code>, why <code>==</code> fails on boxed integers above 127</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Official Java Collections tutorial</span> &mdash; docs.oracle.com/javase/tutorial/collections &mdash; the authoritative reference, read once fully</li>
+    <li><span class="res-name">NeetCode &mdash; "Java for DSA" playlist (YouTube)</span> &mdash; practical syntax walkthroughs mapped directly to interview patterns</li>
+    <li><span class="res-name">GeeksforGeeks Java Collections cheat sheet</span> &mdash; quick syntax lookup while solving problems</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice questions (use Java for all)</div>
+    <ul>
+      <li>LeetCode 1 &mdash; Two Sum (HashMap)</li>
+      <li>LeetCode 387 &mdash; First Unique Character in a String (HashMap)</li>
+      <li>LeetCode 20 &mdash; Valid Parentheses (Deque as stack)</li>
+      <li>LeetCode 215 &mdash; Kth Largest Element in an Array (PriorityQueue)</li>
+      <li>LeetCode 268 &mdash; Missing Number (HashSet)</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Arrays &amp; Hashing</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">25 problems</span>
+  </div>
+  <div class="why-it-matters">
+    Frequency maps, prefix sums, and hashing are the backbone of roughly a third of all easy/medium interview problems. The pattern is always the same: can I avoid a nested loop by remembering what I've seen?
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Frequency counting with HashMap</li>
+    <li>Prefix sum arrays for range queries</li>
+    <li>Index mapping (value &rarr; index lookups)</li>
+    <li>Anagram detection via sorted-string or count-array keys</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (25 total)</div>
+    <ul>
+      <li>LC 1, 217, 242, 49, 238, 36, 128 &mdash; core set</li>
+      <li>LC 347, 271, 1071, 169 &mdash; frequency-based</li>
+      <li>LC 303, 525, 53 &mdash; prefix sums</li>
+      <li>Remaining 14: NeetCode "Arrays &amp; Hashing" module, in order</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Two-Pointers &amp; Sliding Window</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">20 problems</span>
+  </div>
+  <div class="why-it-matters">
+    These two patterns convert O(n&sup2;) brute-force solutions into O(n). Sliding window specifically appears constantly in string/substring problems &mdash; it's one of the highest-frequency patterns in real interviews.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Two pointers from both ends (sorted array problems)</li>
+    <li>Fast/slow pointers (cycle detection groundwork for month 2)</li>
+    <li>Fixed-size sliding window</li>
+    <li>Variable-size sliding window with a HashMap/HashSet</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (20 total)</div>
+    <ul>
+      <li>LC 121, 3, 424, 567, 76 &mdash; sliding window core</li>
+      <li>LC 167, 15, 11, 42 &mdash; two pointers</li>
+      <li>LC 5, 209, 904, 1004 &mdash; variable window</li>
+      <li>Remaining 7: NeetCode "Two Pointers" + "Sliding Window" modules</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- WEEK 2 -->
+<div class="week-header">
+  <h3>Week 2 &mdash; Python fundamentals</h3>
+  <div class="week-theme">Goal: get functional in Python &mdash; the language every AI tool in months 3, 5, and 7 is built on</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Python core syntax, data structures, and tooling</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Low&ndash;Medium</span>
+    <span class="pill pill-gray">Time: 5&ndash;6 days</span>
+  </div>
+  <div class="why-it-matters">
+    Python is the single most powerful language bet for 2026: it runs AI workloads, backend APIs (FastAPI), automation scripts, and data pipelines. You don't need to be a Python expert by week 2 &mdash; you need to be fluent enough that month 2's FastAPI work and month 3's AI integrations don't feel like learning a new language while also learning a new concept.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Core types: lists, dicts, sets, tuples &mdash; and how they map to Java's ArrayList/HashMap/HashSet</li>
+    <li>List comprehensions and dict comprehensions (Python's signature idiom)</li>
+    <li>Functions, default arguments, *args/**kwargs, lambda expressions</li>
+    <li>String formatting with f-strings</li>
+    <li>File I/O: reading/writing JSON and text files</li>
+    <li>Virtual environments: <code>venv</code>, and <code>pip install</code></li>
+    <li>Classes and basic OOP (you already know this from Java &mdash; focus on Python's lighter syntax)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Official Python Tutorial (docs.python.org/3/tutorial)</span> &mdash; sections 1&ndash;9 cover everything you need</li>
+    <li><span class="res-name">"Python for Java Developers" &mdash; freeCodeCamp article</span> &mdash; maps Java concepts directly to Python equivalents, fastest path given your background</li>
+    <li><span class="res-name">Corey Schafer's Python OOP playlist (YouTube)</span> &mdash; clear, practical, no fluff</li>
+    <li><span class="res-name">Real Python &mdash; "Python venv" guide</span> &mdash; get environments right early, saves pain later</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice exercises</div>
+    <ul>
+      <li>Rewrite 5 of your week-1 Java DSA solutions in Python (Two Sum, Valid Parentheses, Kth Largest, etc.)</li>
+      <li>LeetCode 1, 20, 217 &mdash; solve fresh in Python to feel the syntax differences</li>
+      <li>Build a small script: read a JSON file of "students" (name, marks), compute average marks per student, write results to a new JSON file</li>
+      <li>Set up a virtual environment, install <code>requests</code>, write a script that fetches data from a public API (e.g. a joke API) and prints it</li>
+    </ul>
+  </div>
+</div>
+
+<!-- WEEK 3 -->
+<div class="week-header">
+  <h3>Week 3 &mdash; Linux, Git, and version control mastery</h3>
+  <div class="week-theme">Goal: stop relying on GUIs &mdash; command the terminal and Git like an engineer</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Linux command line essentials</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">2&ndash;3 days</span>
+  </div>
+  <div class="why-it-matters">
+    Every cloud server, Docker container, and CI/CD pipeline you'll touch from month 2 onward runs Linux. Comfort with the terminal is assumed, not taught, in every internship.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Navigation: cd, ls, pwd, mkdir, mv, cp, rm</li>
+    <li>Permissions: chmod, chown, understanding rwx</li>
+    <li>Text processing: grep, awk, sed, cat, less, head, tail</li>
+    <li>Process monitoring: ps, top, kill</li>
+    <li>Networking basics: curl, ssh, scp</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"The Linux Command Line" by William Shotts (free PDF)</span> &mdash; chapters 1&ndash;15</li>
+    <li><span class="res-name">OverTheWire: Bandit wargame</span> &mdash; learn by solving terminal puzzles, genuinely fun</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Complete Bandit levels 0&ndash;10 (overthewire.org)</li>
+      <li>Write a one-line grep command to find all TODO comments in a project folder</li>
+      <li>SSH into a free-tier cloud VM (set one up on Oracle Cloud free tier or AWS free tier) and navigate it entirely via terminal</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Advanced Git &amp; conflict resolution</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">2 days</span>
+  </div>
+  <div class="why-it-matters">
+    Open source contributions in month 6 and team collaboration in any internship require more than <code>git add . &amp;&amp; git commit</code>. Interactive rebasing and clean history management are skills that visibly separate juniors from people who've worked on real teams.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Branching models: feature branches, main/develop split</li>
+    <li>Interactive rebase: <code>git rebase -i</code> to squash and reorder commits</li>
+    <li>Cherry-picking specific commits between branches</li>
+    <li>Resolving merge conflicts manually (not just accepting "theirs")</li>
+    <li>Stashing work-in-progress changes</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"Learn Git Branching" (learngitbranching.js.org)</span> &mdash; interactive visual simulator, best resource for this topic</li>
+    <li><span class="res-name">Atlassian Git tutorials &mdash; "Merging vs Rebasing"</span> &mdash; clear conceptual explanation</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Complete all levels of "Learn Git Branching" including the remote branch sections</li>
+      <li>Create a test repo: make 5 messy commits, then squash them into 1 clean commit using interactive rebase</li>
+      <li>Deliberately create a merge conflict between two branches and resolve it manually</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- WEEK 4 -->
+<div class="week-header">
+  <h3>Week 4 &mdash; SQL &amp; relational database fundamentals</h3>
+  <div class="week-theme">Goal: write real queries confidently &mdash; SQL questions appear in almost every technical screen</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">SQL: queries, joins, indexing, and query planning</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Low&ndash;Medium</span>
+    <span class="pill pill-gray">Time: 5 days</span>
+  </div>
+  <div class="why-it-matters">
+    SQL is frequently underrated by students chasing framework depth. In practice, almost every backend interview includes a SQL question, and your month 2 API needs a database. Understanding B-Trees and query plans (not just SELECT syntax) is what separates "can write a query" from "understands why a query is slow."
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>SELECT, WHERE, ORDER BY, LIMIT &mdash; the basics, fast</li>
+    <li>JOINs: INNER, LEFT, RIGHT, FULL &mdash; and when each is correct</li>
+    <li>GROUP BY with aggregate functions (COUNT, SUM, AVG) and HAVING</li>
+    <li>Subqueries and Common Table Expressions (CTEs / WITH clauses)</li>
+    <li>Indexes: how B-Trees speed up lookups, when an index helps vs hurts</li>
+    <li>EXPLAIN ANALYZE: reading a query plan to find slow operations</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">PostgreSQL official tutorial (postgresql.org/docs/current/tutorial.html)</span> &mdash; install Postgres locally and follow along</li>
+    <li><span class="res-name">SQLBolt (sqlbolt.com)</span> &mdash; interactive browser-based exercises, best for absolute fundamentals</li>
+    <li><span class="res-name">"Use the Index, Luke" (use-the-index-luke.com)</span> &mdash; the definitive resource on indexing, written for engineers not DBAs</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice questions (10 SQL on LeetCode)</div>
+    <ul>
+      <li>LC 175 &mdash; Combine Two Tables (basic JOIN)</li>
+      <li>LC 181 &mdash; Employees Earning More Than Their Managers (self-join)</li>
+      <li>LC 184 &mdash; Department Highest Salary (window functions)</li>
+      <li>LC 196 &mdash; Delete Duplicate Emails</li>
+      <li>LC 197 &mdash; Rising Temperature (date comparisons)</li>
+      <li>LC 626 &mdash; Exchange Seats (CASE statements)</li>
+      <li>LC 1158 &mdash; Market Analysis I (multi-table joins + aggregation)</li>
+      <li>LC 178 &mdash; Rank Scores (RANK/DENSE_RANK)</li>
+      <li>LC 580 &mdash; Count Student Number in Departments (LEFT JOIN + GROUP BY)</li>
+      <li>LC 1729 &mdash; Find Followers Count</li>
+    </ul>
+  </div>
+</div>
+
+<div class="goal-box">
+  <div class="goal-title">End of month 1 &mdash; checkpoint</div>
+  <div class="goal-desc">
+    45 DSA problems solved in Java (with 5+ also rewritten in Python). 10 SQL problems solved. Comfortable navigating Linux via terminal only. Can perform an interactive rebase and resolve a merge conflict without help. GitHub and Codolio profiles set up and linked, with a green commit graph started. Local PostgreSQL instance running with at least one practice database.
+  </div>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="month-section">
+<div class="month-banner">
+  <div class="month-num">Month 5 of 7 &mdash; Advancement phase begins</div>
+  <h2>System design &amp; advanced AI</h2>
+  <div class="month-desc">The 4-month foundation made you hireable. This month makes you the candidate they fight over. This is where junior ends and mid-level begins.</div>
+</div>
+
+<div class="intro-text">
+DSA grinding is now mostly behind you (180+ problems with full pattern coverage). This month shifts toward depth: how large systems are actually architected (system design), the cutting edge of AI engineering (agentic systems and evals), professional-grade code discipline (TypeScript, testing), and the operational concerns real engineering teams care about (observability, security).
+</div>
+
+<!-- WEEK 17 -->
+<div class="week-header">
+  <h3>Week 17 &mdash; System design fundamentals</h3>
+  <div class="week-theme">Goal: design 5 real systems from scratch &mdash; this topic determines &#8377;8 LPA vs &#8377;25 LPA offers</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Core system design concepts</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 2 &mdash; Highly valuable</span>
+    <span class="pill pill-gray">Difficulty: High</span>
+    <span class="pill pill-gray">Time: 7 days</span>
+  </div>
+  <div class="why-it-matters">
+    Every interview above entry level asks "design X." Most students study the theory without ever drawing an actual architecture, so when asked to design something live, they freeze. The goal here is fluency through repetition: learn one concept, then immediately apply it in a diagram.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>CAP theorem: consistency vs availability &mdash; why you can't have both during a network partition</li>
+    <li>Load balancing: round robin, least connections, consistent hashing</li>
+    <li>Caching strategies: write-through, write-back, cache invalidation, CDNs</li>
+    <li>Message queues: why Kafka/RabbitMQ exist &mdash; decoupling producers from consumers</li>
+    <li>Database scaling: read replicas, sharding, replication lag</li>
+    <li>Rate limiting algorithms: token bucket, sliding window</li>
+    <li>API gateway patterns and service-to-service communication basics</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"System Design Interview" Vol 1 &amp; 2 &mdash; Alex Xu (book)</span> &mdash; the standard reference, read 1 chapter per day</li>
+    <li><span class="res-name">ByteByteGo (Alex Xu's YouTube + newsletter)</span> &mdash; visual explanations that pair with the book</li>
+    <li><span class="res-name">"Designing Data-Intensive Applications" &mdash; Martin Kleppmann (book)</span> &mdash; deeper conceptual reference, especially for databases and consistency &mdash; read selectively, not cover to cover yet</li>
+    <li><span class="res-name">Grokking the System Design Interview (course)</span> &mdash; structured practice problems with solutions</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice: design 5 systems (use Excalidraw for every diagram)</div>
+    <ul>
+      <li>URL shortener (Bitly clone): hashing scheme, database schema, redirect handling at scale</li>
+      <li>Notification system: push + email + SMS, queue-based fan-out, retry logic</li>
+      <li>Rate limiter: implement token bucket algorithm conceptually and in code</li>
+      <li>Search autocomplete: trie data structure + caching for top suggestions</li>
+      <li>One system of your choice related to your capstone (e.g. "how would this scale to 1 million users?")</li>
+    </ul>
+  </div>
+</div>
+
+<!-- WEEK 18 -->
+<div class="week-header">
+  <h3>Week 18 &mdash; Advanced AI: agents &amp; evals</h3>
+  <div class="week-theme">Goal: move from "AI that answers questions" to "AI that takes actions and can be measured"</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Agentic AI with LangGraph</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-purple">Critical for 2026</span>
+    <span class="pill pill-gray">Difficulty: Medium&ndash;High</span>
+  </div>
+  <div class="why-it-matters">
+    Basic RAG (month 3) is now table stakes. Agents that plan, use tools, and loop until a task is done &mdash; that's what AI companies are actually building right now, and it's the basis of your second flagship project in month 7.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>The ReAct pattern: reason, act, observe, repeat</li>
+    <li>Tool calling: defining function schemas the LLM can invoke</li>
+    <li>LangGraph: stateful, graph-based multi-step agent workflows</li>
+    <li>Memory patterns: short-term (conversation), long-term (vector store), episodic (past interactions)</li>
+    <li>Handling agent failures: retries, fallbacks, human-in-the-loop checkpoints</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">LangGraph official documentation &amp; tutorials</span> &mdash; start with the "quickstart" agent example</li>
+    <li><span class="res-name">DeepLearning.AI &mdash; "AI Agents in LangGraph" (free short course)</span></li>
+    <li><span class="res-name">"Building Effective Agents" &mdash; Anthropic engineering blog</span> &mdash; conceptual patterns for when to use agents vs simpler chains</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Build a research agent: given a topic, it searches the web, summarizes findings, and stores results in a vector store</li>
+      <li>Give it 2 tools minimum (e.g. web search + a calculator or database query tool)</li>
+      <li>Add a loop: agent continues until it has enough information, then produces a final answer</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">AI evaluation (evals)</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-purple">Critical for 2026</span>
+    <span class="pill pill-gray">Difficulty: Medium</span>
+  </div>
+  <div class="why-it-matters">
+    Almost no student knows how to systematically test whether their AI pipeline is actually good. If you can answer "what's your RAG pipeline's hallucination rate?" with real numbers from a test harness, you're in a genuinely tiny group of applicants.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Why evals matter: LLMs are non-deterministic, "it works on my example" isn't proof</li>
+    <li>Metrics: accuracy, faithfulness (does the answer match the source?), relevance, latency, cost per query</li>
+    <li>RAGAS framework: automated RAG-specific evaluation metrics</li>
+    <li>Building a golden dataset: 50 question/expected-answer pairs for your RAG project</li>
+    <li>Running evals automatically (tie into CI/CD from month 4)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">RAGAS documentation (official docs)</span> &mdash; install and run on your month-3 RAG project directly</li>
+    <li><span class="res-name">OpenAI Evals framework (GitHub + docs)</span> &mdash; for general-purpose LLM evaluation patterns</li>
+    <li><span class="res-name">"Evaluating LLM Applications" &mdash; Hamel Husain's blog</span> &mdash; widely cited practitioner guide on building eval pipelines that aren't theater</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable</div>
+    <ul>
+      <li>Build a 50-question golden dataset for your month-3 RAG project</li>
+      <li>Run RAGAS metrics: faithfulness, answer relevance, context precision</li>
+      <li>Document the baseline scores in your README, then try 1 improvement (e.g. better chunking) and re-measure</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- WEEK 19 -->
+<div class="week-header">
+  <h3>Week 19 &mdash; TypeScript &amp; testing discipline</h3>
+  <div class="week-theme">Goal: write code the way real engineering teams write it &mdash; typed and tested</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">TypeScript (strict mode) + Zod</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-teal">Tier 2 &mdash; Highly valuable</span>
+    <span class="pill pill-gray">1 week if JS known</span>
+  </div>
+  <div class="why-it-matters">
+    TypeScript is not optional in serious codebases anymore. It catches entire categories of bugs before runtime and is expected by every startup and product company hiring full-stack engineers.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Basic types, interfaces, type aliases</li>
+    <li>Generics: writing reusable typed functions and components</li>
+    <li>Discriminated unions &mdash; the single most useful pattern for modeling state (loading/success/error)</li>
+    <li>Utility types: Partial, Pick, Omit, Record</li>
+    <li>Zod: runtime validation schemas that mirror your TypeScript types &mdash; critical for validating API responses</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">TypeScript official handbook (typescriptlang.org/docs/handbook)</span> &mdash; read "Everyday Types" through "Generics"</li>
+    <li><span class="res-name">"Total TypeScript" &mdash; Matt Pocock (free tips/YouTube)</span> &mdash; excellent on discriminated unions and generics specifically</li>
+    <li><span class="res-name">Zod official documentation</span> &mdash; short, practical, follow the README examples directly</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Convert your month-3 Next.js frontend fully to TypeScript (strict mode enabled)</li>
+      <li>Define Zod schemas matching your FastAPI Pydantic models &mdash; validate every API response</li>
+      <li>Refactor 3 components to use discriminated unions for loading/error/success states</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Testing: pytest + Playwright</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-teal">Tier 2 &mdash; Highly valuable</span>
+    <span class="pill pill-gray">3&ndash;4 days</span>
+  </div>
+  <div class="why-it-matters">
+    Having tests in your portfolio projects is a rare and immediately noticed signal &mdash; it says "I've thought about what happens when my code breaks." Most student codebases have zero tests. You don't need 100% coverage; you need tests that exist and pass in CI.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>pytest basics: fixtures, parametrize, assert patterns</li>
+    <li>Testing FastAPI routes with <code>TestClient</code></li>
+    <li>Mocking external API calls (e.g. don't hit the real LLM API in tests)</li>
+    <li>Playwright basics: browser automation for end-to-end tests</li>
+    <li>Writing one critical user-flow test (e.g. login &rarr; upload doc &rarr; ask question &rarr; see answer)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">pytest official documentation &mdash; "Getting Started"</span></li>
+    <li><span class="res-name">FastAPI docs &mdash; "Testing" section</span> &mdash; written specifically for your stack</li>
+    <li><span class="res-name">Playwright official docs &mdash; "Getting Started" + "Writing Tests"</span></li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable</div>
+    <ul>
+      <li>Write 10+ pytest unit tests for your FastAPI routes (CRUD + the AI endpoint, with the LLM call mocked)</li>
+      <li>Write 1 Playwright end-to-end test covering your core user flow</li>
+      <li>Add both to your CI pipeline from month 4 &mdash; add a test coverage badge to your README</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- WEEK 20 -->
+<div class="week-header">
+  <h3>Week 20 &mdash; Observability &amp; security basics</h3>
+  <div class="week-theme">Goal: know when your app breaks before users tell you, and don't ship known vulnerabilities</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Observability: logging, error tracking, and metrics</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-green">Solid addition</span>
+    <span class="pill pill-gray">3 days</span>
+  </div>
+  <div class="why-it-matters">
+    Logs tell you what happened. Metrics tell you how bad. Traces tell you exactly where. Adding a metrics dashboard transforms your capstone from "I built a backend" into "I built a backend I can monitor in production."
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Structured logging with <code>structlog</code> (Python) &mdash; JSON logs instead of plain text</li>
+    <li>Sentry: error tracking setup (free tier, ~10 minutes)</li>
+    <li>Prometheus: metrics collection basics &mdash; counters, gauges, histograms</li>
+    <li>Grafana: building a simple dashboard from Prometheus metrics</li>
+    <li>Health check endpoints and basic uptime monitoring</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">structlog official documentation</span></li>
+    <li><span class="res-name">Sentry quickstart for FastAPI (official docs)</span></li>
+    <li><span class="res-name">"Prometheus + Grafana with Docker Compose" &mdash; search for a guide that sets up both via compose</span></li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Add structured JSON logging to your FastAPI app</li>
+      <li>Connect Sentry &mdash; deliberately trigger an error and confirm it appears in the dashboard</li>
+      <li>Add Prometheus + Grafana via docker-compose, create one dashboard panel (e.g. request count, response time)</li>
+      <li>Add a <code>/health</code> endpoint and a screenshot of your Grafana dashboard to the README</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Application security: OWASP Top 10 + prompt injection</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-green">Solid addition</span>
+    <span class="pill pill-gray">3 days</span>
+  </div>
+  <div class="why-it-matters">
+    Security isn't a separate job &mdash; every engineer is responsible for not shipping vulnerabilities. With LLM apps deployed everywhere, knowing how to prevent both SQL injection AND prompt injection puts you in a very small category of candidates.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>OWASP Top 10 overview: SQL injection, XSS, CSRF, broken authentication, insecure deserialization</li>
+    <li>JWT: how it works, common failure modes, token rotation strategy</li>
+    <li>CORS configuration: what it actually protects against</li>
+    <li>Rate limiting at the API level (ties into week 17's token bucket design)</li>
+    <li>Prompt injection: how attackers manipulate LLM apps via crafted input, and basic mitigations (input/output validation, system prompt isolation)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">OWASP Top 10 official project page (owasp.org)</span> &mdash; read the official summaries for each category</li>
+    <li><span class="res-name">"JWT.io" introduction guide</span> &mdash; understand the token structure and common pitfalls</li>
+    <li><span class="res-name">OWASP "Top 10 for LLM Applications"</span> &mdash; prompt injection and LLM-specific risks, directly relevant to your RAG/agent projects</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice</div>
+    <ul>
+      <li>Audit your capstone for SQL injection (are you using parameterized queries via SQLAlchemy? confirm yes)</li>
+      <li>Add explicit CORS configuration and rate limiting to your FastAPI app</li>
+      <li>Write 3 adversarial prompts that try to break your RAG/agent system's instructions, and add basic input sanitization to mitigate them</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<div class="goal-box">
+  <div class="goal-title">End of month 5 &mdash; checkpoint</div>
+  <div class="goal-desc">
+    System design fluency with 5 diagrammed systems. An agentic AI project (research agent with tools and memory). RAGAS evaluation suite on your RAG project with documented metrics. Frontend fully in TypeScript with Zod validation. 10+ pytest tests and 1 Playwright test in CI. Observability dashboard (Prometheus + Grafana) and security hardening (CORS, rate limiting, prompt injection mitigations) added to capstone. DSA total: 230+ problems.
+  </div>
+</div>
+
+</div>
+</body>
+</html>

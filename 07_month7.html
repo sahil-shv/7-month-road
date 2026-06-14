@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="month-section">
+<div class="month-banner">
+  <div class="month-num">Month 7 of 7 &mdash; Final month</div>
+  <h2>Second flagship &amp; application blitz</h2>
+  <div class="month-desc">Conversion month. Everything built over 6 months becomes interview ammunition. The goal: land your first real internship, freelance client, or PPO conversation.</div>
+</div>
+
+<div class="intro-text">
+This month has two halves. The first two weeks build a second flagship project &mdash; one that proves you understand the cutting edge of AI engineering (agentic systems, not just RAG) and finalize your personal brand. The last two weeks are pure execution: applications, networking, and conversion.
+</div>
+
+<!-- WEEK 25 -->
+<div class="week-header">
+  <h3>Week 25 &mdash; Second flagship project: agentic AI app</h3>
+  <div class="week-theme">Goal: build something that proves you've worked with agents, not just RAG</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Agentic AI application with async processing and persistent memory</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-purple">Flagship project 2</span>
+    <span class="pill pill-gray">Difficulty: High</span>
+    <span class="pill pill-gray">7 days</span>
+  </div>
+  <div class="why-it-matters">
+    Your month-4 capstone proved you can build full-stack. This project proves you understand the architectural patterns that matter most in 2026: agent loops, tool use, async task handling, and real-time updates. It should be demonstrably more complex than the capstone &mdash; the project that makes interviewers ask "how did you build that?"
+  </div>
+  <div class="sub-label">Project ideas (pick one)</div>
+  <ul>
+    <li><strong>AI job application agent:</strong> reads a job description, tailors your resume bullets to match, drafts a cover letter, and tracks the application &mdash; directly useful to you and demonstrates agentic reasoning on a real task</li>
+    <li><strong>AI code review bot (GitHub App):</strong> listens for new PRs via webhook, runs an agent that reviews the diff, flags issues, and posts comments &mdash; demonstrates webhooks, async processing, and real deployment</li>
+    <li><strong>Multi-agent research tool:</strong> one agent searches, one summarizes, one cross-references and cites sources &mdash; demonstrates multi-agent coordination, the most advanced pattern covered</li>
+  </ul>
+  <div class="sub-label">Architecture requirements (all must be present)</div>
+  <ul>
+    <li>LangGraph for agent orchestration with explicit state management</li>
+    <li>pgvector for persistent agent memory (the agent should "remember" across sessions)</li>
+    <li>Celery + Redis: async task queue for the agent's long-running work (so the API doesn't block)</li>
+    <li>WebSocket connection: frontend shows real-time progress updates as the agent works ("Searching...", "Summarizing...", "Done")</li>
+    <li>Architecture diagram (Excalidraw) + 3-minute demo video in the README</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Celery official documentation &mdash; "First Steps with Celery"</span></li>
+    <li><span class="res-name">FastAPI + WebSockets official tutorial section</span></li>
+    <li><span class="res-name">LangGraph "persistence" documentation</span> &mdash; covers checkpointing and memory across sessions specifically</li>
+  </ul>
+</div>
+
+<!-- WEEK 26 -->
+<div class="week-header">
+  <h3>Week 26 &mdash; Personal brand finalization</h3>
+  <div class="week-theme">Goal: recruiters spend seconds on a profile &mdash; make every second count</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">GitHub profile</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-green">Brand</span>
+    <span class="pill pill-gray">2&ndash;3 days</span>
+  </div>
+  <div class="why-it-matters">
+    Your GitHub is your resume's proof layer. Clicking on a repo should tell a coherent story without needing explanation.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Write a profile README: who you are, what you build, links to your top 3 projects</li>
+    <li>Pin: month-4 capstone, month-7 agentic project, and your strongest beginner project</li>
+    <li>Every pinned repo needs: clear README, live demo link, tech stack badges, architecture diagram</li>
+    <li>Aim for a green commit graph showing consistency &mdash; daily small commits matter more than streaks</li>
+    <li>Goal: get 2 repos to 20+ stars (ask friends to star genuinely useful ones, post on relevant subreddits)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"Awesome GitHub Profile READMEs" (GitHub repo of examples)</span> &mdash; for inspiration on structure, don't copy verbatim</li>
+  </ul>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">LinkedIn + portfolio site + Codolio</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-green">Brand</span>
+    <span class="pill pill-gray">3 days</span>
+  </div>
+  <div class="why-it-matters">
+    These are the three places recruiters check, in order: LinkedIn (find you), portfolio (verify you), Codolio/GitHub (prove you).
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>LinkedIn headline: "AI + Full Stack Engineer | Python &middot; FastAPI &middot; LangChain &middot; Next.js &middot; AWS"</li>
+    <li>Featured section: pin both flagship project demo videos</li>
+    <li>Add all 4+ projects under Experience with live links and one-line impact statements</li>
+    <li>Portfolio site: Next.js on Vercel, minimal &mdash; who you are, what you've built, contact link. 3 days max, don't over-design</li>
+    <li>Codolio: confirm LeetCode (300+) and GitHub stats are synced and visible at the top of your resume</li>
+  </ul>
+</div>
+</div>
+
+<!-- WEEK 27-28 -->
+<div class="week-header">
+  <h3>Weeks 27&ndash;28 &mdash; Application blitz &amp; networking</h3>
+  <div class="week-theme">Goal: 50 applications, referral-focused networking, conversion to interviews</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Where and how to apply</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-amber">Execution</span>
+    <span class="pill pill-gray">2 weeks</span>
+  </div>
+  <div class="why-it-matters">
+    Volume matters, but targeting matters more. 50 well-targeted applications outperform 200 generic ones.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Wellfound (AngelList): best for AI startups, Series A/B &mdash; filter by "actively hiring" and remote-friendly</li>
+    <li>LinkedIn Easy Apply: minimum 5 per day, prioritize roles mentioning AI/LLM/RAG in the description</li>
+    <li>Direct applications: identify 20 target companies (mix of AI startups and product companies), check careers pages weekly</li>
+    <li>Cold email: 3 founders per week &mdash; short (under 100 words), specific to their product, with a link to your relevant project</li>
+    <li>Internshala: still valid for India-based internships, especially for non-Tier-1 college students</li>
+    <li>Target: 50 applications total across both weeks</li>
+  </ul>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Networking that converts</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-amber">Execution</span>
+    <span class="pill pill-gray">Ongoing</span>
+  </div>
+  <div class="why-it-matters">
+    Referrals convert roughly 4x better than cold applications. Most students never ask, which is exactly why asking works.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Message alumni from your college working at target companies &mdash; LinkedIn search by school + company</li>
+    <li>Attend at least 1 tech meetup (Delhi has frequent AI/dev meetups) &mdash; bring a one-line pitch about your agentic AI project</li>
+    <li>Engage on X/Twitter with AI engineers and founders you follow &mdash; genuine comments on their posts, not generic praise</li>
+    <li>Cold DM template: "I used [their product], built [your relevant project], noticed [specific, genuine observation] &mdash; would love to show you what I built, 15 minutes?"</li>
+    <li>Never ask for a job directly in the first message &mdash; ask for 15 minutes of their time</li>
+  </ul>
+</div>
+</div>
+
+<div class="goal-box">
+  <div class="goal-title">End of month 7 &mdash; your complete profile</div>
+  <div class="goal-desc">
+    2 flagship projects live (full-stack AI capstone + agentic AI app with async processing and persistent memory). 2 merged open-source PRs. 300+ DSA problems with pattern mastery. 2 technical blog posts. Polished GitHub, LinkedIn, portfolio site, and Codolio. 50 targeted applications sent plus active networking. At this point you are objectively stronger than roughly 90% of applicants from non-IIT colleges applying for AI/SWE roles in 2026.
+  </div>
+</div>
+
+</div>
+</body>
+</html>

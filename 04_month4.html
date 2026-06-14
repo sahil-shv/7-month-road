@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="month-section">
+<div class="month-banner">
+  <div class="month-num">Month 4 of 7</div>
+  <h2>Ship the capstone</h2>
+  <div class="month-desc">Everything from the last three months comes together into one flagship project. Then you make it visible and apply.</div>
+</div>
+
+<div class="intro-text">
+This is the final foundation month. Dynamic programming is the hardest remaining DSA topic and the one most heavily tested in difficult interviews. CI/CD automates the deployment work you did manually in month 3. The capstone project merges your full stack &mdash; Java/Python DSA fluency, FastAPI backend, AI/RAG layer, Docker, AWS, and Next.js frontend &mdash; into a single, demo-able system with an architecture diagram.
+</div>
+
+<!-- WEEK 13 -->
+<div class="week-header">
+  <h3>Week 13 &mdash; Dynamic programming &amp; mocks</h3>
+  <div class="week-theme">Goal: demystify DP &mdash; remember every dead end so you never repeat work</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Dynamic Programming: memoization, tabulation, and classic archetypes</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-red">Tier 1 &mdash; Hardest topic, must learn</span>
+    <span class="pill pill-gray">Difficulty: High</span>
+    <span class="pill pill-gray">30 problems</span>
+  </div>
+  <div class="why-it-matters">
+    DP is like solving a maze by remembering every dead end so you never go down the same wrong path twice. It is the topic students fear most and the one that most reliably separates candidates in hard interview rounds at product companies and FAANG-adjacent firms.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Memoization (top-down, recursion + cache) vs tabulation (bottom-up, iterative table)</li>
+    <li>1D DP: climbing stairs, house robber, decode ways</li>
+    <li>0/1 Knapsack and its variants (subset sum, partition equal subset)</li>
+    <li>Unbounded Knapsack (coin change, combination sum)</li>
+    <li>Longest Common Subsequence and string DP (edit distance, palindromic substrings)</li>
+    <li>Matrix Chain Multiplication and interval DP</li>
+    <li>2D grid DP (unique paths, minimum path sum)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">NeetCode "Dynamic Programming" playlist (YouTube)</span> &mdash; the clearest visual breakdown of memo vs tabulation available</li>
+    <li><span class="res-name">"Dynamic Programming for Beginners" &mdash; AlgoExpert / freeCodeCamp</span> &mdash; pattern-based grouping rather than problem-by-problem</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (30 total)</div>
+    <ul>
+      <li>LC 70, 198, 91, 322, 416 &mdash; 1D &amp; knapsack core</li>
+      <li>LC 1143, 72, 5, 647, 1035 &mdash; string DP</li>
+      <li>LC 64, 62, 95, 312, 1039 &mdash; grid &amp; interval DP</li>
+      <li>Remaining 15: NeetCode "1-D DP" + "2-D DP" modules, complete in order</li>
+    </ul>
+  </div>
+  <div class="sub-label">Unassisted speed mocking</div>
+  <div class="why-it-matters" style="margin-top:0">
+    Practice writing robust algorithmic code without copilots or auto-completions. Real interviews and online assessments don't allow AI assistance &mdash; the muscle memory of writing clean syntax under time pressure has to be built deliberately.
+  </div>
+  <ul>
+    <li>Pick 2 medium problems daily, solve in 45 minutes total, no AI tools, no IDE autocomplete</li>
+    <li>Talk through your approach out loud before writing any code (this is what interviewers actually evaluate)</li>
+  </ul>
+</div>
+
+<!-- WEEK 14 -->
+<div class="week-header">
+  <h3>Week 14 &mdash; CI/CD pipelines</h3>
+  <div class="week-theme">Goal: make your code deploy itself every time you push</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">GitHub Actions: automated testing, building, and deployment</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-teal">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Medium</span>
+    <span class="pill pill-gray">Time: 5 days</span>
+  </div>
+  <div class="why-it-matters">
+    Imagine if every time you saved your homework, it automatically got checked and handed in. CI/CD does this for code: every push triggers tests, builds, and (optionally) deployment automatically. A green CI badge on your GitHub repo is a small but immediately recognizable signal of professional habits.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>GitHub Actions YAML syntax: workflows, jobs, steps, triggers (on push, on pull_request)</li>
+    <li>Running linters (Ruff for Python, ESLint for TypeScript) as a CI step</li>
+    <li>Running your pytest test suite automatically on every push</li>
+    <li>Building and pushing Docker images to a registry (Docker Hub or GitHub Container Registry)</li>
+    <li>Secure secrets management: GitHub Secrets for API keys and credentials</li>
+    <li>Automatic deployment: SSH into your EC2 instance and pull the new image on merge to main</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">GitHub Actions official documentation &mdash; "Quickstart"</span></li>
+    <li><span class="res-name">"GitHub Actions Tutorial" &mdash; TechWorld with Nana (YouTube)</span> &mdash; covers the exact build-test-deploy pipeline you need</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable / practice</div>
+    <ul>
+      <li>Add a <code>.github/workflows/ci.yml</code> to your month-3 project</li>
+      <li>Pipeline steps: run Ruff lint &rarr; run pytest &rarr; build Docker image &rarr; push to registry</li>
+      <li>Add a second workflow: on merge to main, SSH into EC2 and redeploy the new container</li>
+      <li>Confirm: pushing a code change results in a fully automated deploy with zero manual steps</li>
+    </ul>
+  </div>
+</div>
+
+<!-- WEEK 15 -->
+<div class="week-header">
+  <h3>Week 15 &mdash; The capstone project</h3>
+  <div class="week-theme">Goal: one project that uses everything &mdash; the centerpiece of your resume</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Capstone: full-stack AI application with cloud infrastructure</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-purple">Flagship project</span>
+    <span class="pill pill-gray">Difficulty: High</span>
+    <span class="pill pill-gray">7 days</span>
+  </div>
+  <div class="why-it-matters">
+    This is your masterpiece. A single project that demonstrably uses every skill from months 1&ndash;4: it needs to be live, usable, and impressive enough to walk an interviewer through end-to-end. The architecture diagram at the top of the README is what gets a project past a recruiter's first scan.
+  </div>
+  <div class="sub-label">Architecture requirements</div>
+  <ul>
+    <li>Backend: Python (FastAPI) handling REST endpoints and an AI/RAG feature</li>
+    <li>Database: PostgreSQL for structured data, pgvector or ChromaDB for embeddings</li>
+    <li>Caching/queue: Redis for caching frequent queries</li>
+    <li>AI layer: LLM API integration (OpenAI/Anthropic/Gemini, or AWS Bedrock if exploring AWS-native AI)</li>
+    <li>Frontend: Next.js + Tailwind, deployed on Vercel</li>
+    <li>Infrastructure: multi-stage Docker containers, docker-compose for local dev, deployed on AWS EC2 inside a VPC</li>
+    <li>CI/CD: GitHub Actions pipeline from week 14, fully automated</li>
+    <li>Documentation: architecture diagram (Excalidraw or Eraser.io) pinned at the top of the README, plus a 2-minute demo video</li>
+  </ul>
+  <div class="sub-label">Suggested project ideas (pick one)</div>
+  <ul>
+    <li><strong>AI-powered job tracker:</strong> paste job descriptions, AI extracts required skills, matches against your resume, tracks application status &mdash; demonstrates auth, CRUD, AI extraction, and real personal usefulness</li>
+    <li><strong>Document intelligence platform:</strong> upload PDFs/docs, RAG-based Q&amp;A with source citations, user accounts, and history &mdash; an extension of your month-3 project with auth and persistence added</li>
+    <li><strong>Code review assistant:</strong> GitHub webhook triggers an AI review on every PR, posts comments back &mdash; demonstrates webhooks, async processing, and real DevOps integration</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Excalidraw (excalidraw.com)</span> &mdash; free, fast architecture diagramming, exports directly to PNG for your README</li>
+    <li><span class="res-name">"How to write a great README" &mdash; Make a README (makeareadme.com)</span> &mdash; structure guide</li>
+  </ul>
+</div>
+
+<!-- WEEK 16 -->
+<div class="week-header">
+  <h3>Week 16 &mdash; Job selection readiness</h3>
+  <div class="week-theme">Goal: convert four months of work into actual interview calls</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Resume construction</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-amber">Critical for conversion</span>
+    <span class="pill pill-gray">2 days</span>
+  </div>
+  <div class="why-it-matters">
+    Recruiters spend seconds per resume. One page, every bullet quantified, links clickable. This is the difference between a resume that gets read and one that gets skipped.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Strictly 1 page &mdash; cut anything that doesn't support your target role</li>
+    <li>Every bullet follows the XYZ formula: "Accomplished X, measured by Y, by doing Z" (e.g. "Reduced API response time by 40% by adding Redis caching to high-traffic endpoints")</li>
+    <li>Clickable links: GitHub, Codolio, LinkedIn, portfolio, live demo URLs</li>
+    <li>List the capstone project prominently with tech stack and a one-line impact statement</li>
+  </ul>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">LinkedIn positioning</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-amber">Critical for conversion</span>
+    <span class="pill pill-gray">1 day</span>
+  </div>
+  <div class="why-it-matters">
+    Recruiters search by keyword. A headline that says "student" gets filtered out; a headline that says what you actually build gets found.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Activate Creator/Professional mode</li>
+    <li>Headline: "AI + Full Stack Engineer | Python &middot; FastAPI &middot; Next.js &middot; AWS" (not "B.Tech Student")</li>
+    <li>Add the capstone under Experience (not Education) with the live demo link</li>
+    <li>Post a 60-second demo video of the capstone with a short technical writeup</li>
+  </ul>
+</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Application strategy</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-amber">Critical for conversion</span>
+    <span class="pill pill-gray">Ongoing</span>
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Apply to 5+ AI-focused SWE internships per day on Wellfound (AngelList) and LinkedIn</li>
+    <li>Cold-email 3 startup founders per week &mdash; short, specific, reference something real about their product</li>
+    <li>Draft a 200-word "what I built and why" explanation of the capstone &mdash; practice saying it out loud, this is your interview opener</li>
+    <li>Run 2 mock interviews this week: 1 DSA (timed, 45 min, 2 problems), 1 behavioural (record yourself)</li>
+  </ul>
+</div>
+
+<div class="goal-box">
+  <div class="goal-title">End of month 4 &mdash; checkpoint (foundation complete)</div>
+  <div class="goal-desc">
+    180+ DSA problems solved across Java and Python with full pattern coverage (arrays, hashing, two-pointers, stacks, linked lists, trees, graphs, heaps, DP). One capstone project: full-stack, AI-integrated, containerized, CI/CD-automated, deployed on AWS, with a public architecture diagram and demo video. Resume at 1 page with quantified bullets. LinkedIn repositioned. Applications going out daily. This is the foundation &mdash; months 5&ndash;7 build depth on top of it.
+  </div>
+</div>
+
+</div>
+</body>
+</html>

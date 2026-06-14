@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>7-Month SWE Roadmap — From Foundations to AI Engineer</title>
+    <meta name="description"
+        content="A 7-month software engineering learning roadmap covering DSA, Python, Docker, AI/RAG, system design, open source, and career prep.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="top-nav">
+        <div class="nav-logo">7M<span>.</span>Roadmap</div>
+        <button class="hamburger" onclick="document.querySelector('.nav-months').classList.toggle('show')"
+            aria-label="Menu">☰</button>
+        <div class="nav-months" id="navMonths"></div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Your 7-Month Path to AI + Full-Stack Engineer</h1>
+        <p>A structured roadmap from language foundations to shipping agentic AI apps, one month at a time.</p>
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <div class="val">28</div>
+                <div class="label">Weeks</div>
+            </div>
+            <div class="hero-stat">
+                <div class="val">300+</div>
+                <div class="label">DSA Problems</div>
+            </div>
+            <div class="hero-stat">
+                <div class="val">25+</div>
+                <div class="label">Tech Stack Items</div>
+            </div>
+            <div class="hero-stat">
+                <div class="val">4–5</div>
+                <div class="label">Live Projects</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MONTHS CONTAINER -->
+    <main class="container" id="roadmap"></main>
+
+    <!-- TECH STACK -->
+    <section class="container" id="stack">
+        <h2 class="section-title">Complete Tech Stack</h2>
+        <div class="stack-grid">
+            <div class="stack-group">
+                <h3>Languages</h3>
+                <div class="stack-item"><span class="name">Java</span><span class="desc">Primary DSA — Collections
+                        framework, 300+ problems</span></div>
+                <div class="stack-item"><span class="name">Python</span><span class="desc">Backend (FastAPI), AI/ML,
+                        scripting</span></div>
+                <div class="stack-item"><span class="name">TypeScript</span><span class="desc">Frontend (strict mode),
+                        Zod, React/Next.js</span></div>
+                <div class="stack-item"><span class="name">SQL</span><span class="desc">PostgreSQL — joins, CTEs, window
+                        functions, indexing</span></div>
+            </div>
+            <div class="stack-group">
+                <h3>AI / ML Stack</h3>
+                <div class="stack-item"><span class="name">LLM APIs</span><span class="desc">OpenAI / Anthropic / Gemini
+                        — prompts, function calling</span></div>
+                <div class="stack-item"><span class="name">LangChain</span><span class="desc">Chains, prompt templates,
+                        RAG pipelines</span></div>
+                <div class="stack-item"><span class="name">LangGraph</span><span class="desc">Stateful multi-step
+                        agents, ReAct pattern</span></div>
+                <div class="stack-item"><span class="name">pgvector</span><span class="desc">Vector similarity search,
+                        embeddings storage</span></div>
+                <div class="stack-item"><span class="name">RAGAS</span><span class="desc">RAG evaluation — faithfulness,
+                        relevance</span></div>
+            </div>
+            <div class="stack-group">
+                <h3>Backend</h3>
+                <div class="stack-item"><span class="name">FastAPI</span><span class="desc">Async REST APIs, Pydantic,
+                        OpenAPI docs</span></div>
+                <div class="stack-item"><span class="name">PostgreSQL</span><span class="desc">Schema design, indexing,
+                        query optimization</span></div>
+                <div class="stack-item"><span class="name">Redis</span><span class="desc">Caching layer and Celery
+                        broker</span></div>
+                <div class="stack-item"><span class="name">Celery</span><span class="desc">Async task queues for agent
+                        jobs</span></div>
+                <div class="stack-item"><span class="name">WebSockets</span><span class="desc">Real-time progress
+                        updates</span></div>
+            </div>
+            <div class="stack-group">
+                <h3>Frontend</h3>
+                <div class="stack-item"><span class="name">Next.js</span><span class="desc">App Router, server/client
+                        components</span></div>
+                <div class="stack-item"><span class="name">Tailwind CSS</span><span class="desc">Utility-first
+                        responsive styling</span></div>
+                <div class="stack-item"><span class="name">Zod</span><span class="desc">Runtime validation mirroring
+                        Pydantic</span></div>
+            </div>
+            <div class="stack-group">
+                <h3>Infrastructure & DevOps</h3>
+                <div class="stack-item"><span class="name">Docker</span><span class="desc">Multi-stage builds, Compose,
+                        networks</span></div>
+                <div class="stack-item"><span class="name">GitHub Actions</span><span class="desc">CI/CD — lint, test,
+                        build, deploy</span></div>
+                <div class="stack-item"><span class="name">AWS</span><span class="desc">IAM, EC2, S3, VPC</span></div>
+                <div class="stack-item"><span class="name">Prometheus</span><span class="desc">Metrics + Grafana
+                        dashboards</span></div>
+                <div class="stack-item"><span class="name">Sentry</span><span class="desc">Error tracking in
+                        production</span></div>
+            </div>
+            <div class="stack-group">
+                <h3>Testing & Security</h3>
+                <div class="stack-item"><span class="name">pytest</span><span class="desc">Unit/integration tests,
+                        mocks</span></div>
+                <div class="stack-item"><span class="name">Playwright</span><span class="desc">End-to-end browser
+                        tests</span></div>
+                <div class="stack-item"><span class="name">OWASP Top 10</span><span class="desc">SQL injection, XSS,
+                        CSRF mitigated</span></div>
+                <div class="stack-item"><span class="name">Prompt Injection</span><span class="desc">Input sanitization,
+                        system prompt isolation</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section class="container" id="outcomes">
+        <h2 class="section-title">Final Outcomes</h2>
+        <div class="outcomes-grid">
+            <div class="outcome">
+                <div class="val">300+</div>
+                <div class="label">DSA Problems</div>
+                <div class="note">Pattern mastery in Java + Python</div>
+            </div>
+            <div class="outcome">
+                <div class="val">4–5</div>
+                <div class="label">Live Projects</div>
+                <div class="note">With URLs, demos & architecture diagrams</div>
+            </div>
+            <div class="outcome">
+                <div class="val">2+</div>
+                <div class="label">Open Source PRs</div>
+                <div class="note">Merged in 1000+ star repos</div>
+            </div>
+            <div class="outcome">
+                <div class="val">2</div>
+                <div class="label">Blog Posts</div>
+                <div class="note">On real problems solved</div>
+            </div>
+            <div class="outcome">
+                <div class="val">25+</div>
+                <div class="label">Tech Stack Items</div>
+                <div class="note">All used across shipped projects</div>
+            </div>
+            <div class="outcome">
+                <div class="val">₹15–35L</div>
+                <div class="label">Target Salary</div>
+                <div class="note">Startup / product roles (India)</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">Built with focus. 7 months. Zero shortcuts.</footer>
+
+    <script>
+        // ===== ROADMAP DATA =====
+        const months = [
+            {
+                id: 1, title: "Language Foundations & Tooling", color: "m1",
+                desc: "Get every core tool working so months 2–7 move fast.",
+                tags: [{ t: "Java DSA", c: "blue" }, { t: "Python", c: "teal" }, { t: "Linux/Git", c: "gray" }, { t: "SQL", c: "blue" }],
+                weeks: [
+                    {
+                        title: "Week 1 — Java Collections & DSA Sprint", goal: "Master Java's built-in data structures instinctively", skills: [
+                            {
+                                name: "Java Collections Framework", pills: [{ t: "Tier 1 — Must learn", c: "blue" }, { t: "Medium", c: "gray" }, { t: "4–5 days", c: "gray" }], why: "Every DSA problem depends on picking the right container. HashMap for O(1) lookups, Deque as both stack and queue, PriorityQueue for heap-based problems.",
+                                learn: ["ArrayList: add, get, set, sort with custom comparators", "HashMap: put, get, getOrDefault, iterating with entrySet", "HashSet: add, contains for deduplication", "Deque (ArrayDeque): push/pop/peek for stack; offer/poll for queue", "PriorityQueue: default min-heap, custom comparator for max-heap", "Autoboxing pitfalls: Integer vs int, == fails above 127"],
+                                practice: ["LC 1 — Two Sum (HashMap)", "LC 387 — First Unique Character (HashMap)", "LC 20 — Valid Parentheses (Deque)", "LC 215 — Kth Largest (PriorityQueue)", "LC 268 — Missing Number (HashSet)"]
+                            },
+                            {
+                                name: "Arrays & Hashing", pills: [{ t: "Tier 1", c: "blue" }, { t: "25 problems", c: "gray" }], why: "Frequency maps, prefix sums, and hashing are the backbone of ~⅓ of easy/medium interview problems.",
+                                learn: ["Frequency counting with HashMap", "Prefix sum arrays for range queries", "Index mapping (value → index lookups)", "Anagram detection via sorted-string keys"],
+                                practice: ["LC 1, 217, 242, 49, 238, 36, 128", "LC 347, 271, 1071, 169 — frequency-based", "LC 303, 525, 53 — prefix sums"]
+                            },
+                            {
+                                name: "Two-Pointers & Sliding Window", pills: [{ t: "Tier 1", c: "blue" }, { t: "20 problems", c: "gray" }], why: "Convert O(n²) brute-force into O(n). Sliding window appears constantly in string/substring problems.",
+                                learn: ["Two pointers from both ends (sorted arrays)", "Fast/slow pointers (cycle detection)", "Fixed-size sliding window", "Variable-size sliding window with HashMap"],
+                                practice: ["LC 121, 3, 424, 567, 76 — sliding window", "LC 167, 15, 11, 42 — two pointers", "LC 5, 209, 904, 1004 — variable window"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 2 — Python Fundamentals", goal: "Get functional in Python — the language every AI tool is built on", skills: [
+                            {
+                                name: "Python Core Syntax & Tooling", pills: [{ t: "Tier 1", c: "blue" }, { t: "Low–Medium", c: "gray" }, { t: "5–6 days", c: "gray" }], why: "Python runs AI workloads, backend APIs (FastAPI), automation scripts. Fluency here makes months 2–7 seamless.",
+                                learn: ["Core types: lists, dicts, sets, tuples", "List/dict comprehensions", "Functions, *args/**kwargs, lambda", "f-strings, File I/O (JSON)", "Virtual environments: venv, pip install", "Classes and basic OOP"],
+                                practice: ["Rewrite 5 Java DSA solutions in Python", "LC 1, 20, 217 in Python", "Build script: read JSON, compute averages, write results", "Set up venv, install requests, fetch from public API"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 3 — Linux, Git & Version Control", goal: "Stop relying on GUIs — command the terminal like an engineer", skills: [
+                            {
+                                name: "Linux Command Line", pills: [{ t: "Tier 1", c: "blue" }, { t: "2–3 days", c: "gray" }], why: "Every cloud server, Docker container, and CI/CD pipeline runs Linux.",
+                                learn: ["Navigation: cd, ls, pwd, mkdir, mv, cp, rm", "Permissions: chmod, chown, rwx", "Text processing: grep, awk, sed", "Process monitoring: ps, top, kill", "Networking: curl, ssh, scp"],
+                                practice: ["Bandit levels 0–10 (overthewire.org)", "One-line grep for all TODOs in a project", "SSH into a free-tier cloud VM"]
+                            },
+                            {
+                                name: "Advanced Git & Conflict Resolution", pills: [{ t: "Tier 1", c: "blue" }, { t: "2 days", c: "gray" }], why: "Open source and team collaboration require more than git add && git commit.",
+                                learn: ["Feature branches, main/develop split", "Interactive rebase: squash and reorder", "Cherry-picking commits", "Resolving merge conflicts manually", "Stashing work-in-progress"],
+                                practice: ["Complete Learn Git Branching (all levels)", "Squash 5 messy commits into 1", "Create and resolve a merge conflict"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 4 — SQL & Relational Databases", goal: "Write real queries — SQL appears in almost every technical screen", skills: [
+                            {
+                                name: "SQL: Queries, Joins, Indexing", pills: [{ t: "Tier 1", c: "blue" }, { t: "Low–Medium", c: "gray" }, { t: "5 days", c: "gray" }], why: "Almost every backend interview includes SQL. Understanding B-Trees and query plans separates 'can write a query' from 'understands why it's slow.'",
+                                learn: ["SELECT, WHERE, ORDER BY, LIMIT", "JOINs: INNER, LEFT, RIGHT, FULL", "GROUP BY + aggregates + HAVING", "Subqueries and CTEs", "Indexes: B-Trees, when they help vs hurt", "EXPLAIN ANALYZE: reading query plans"],
+                                practice: ["LC 175 — Combine Two Tables", "LC 181 — Employees vs Managers (self-join)", "LC 184 — Department Highest Salary", "LC 178 — Rank Scores (DENSE_RANK)", "LC 196, 197, 626, 1158, 580, 1729"]
+                            }
+                        ]
+                    }
+                ],
+                checkpoint: "45 DSA problems in Java (5+ rewritten in Python). 10 SQL problems. Comfortable in Linux terminal. Can rebase and resolve conflicts. GitHub commit graph started. Local PostgreSQL running."
+            },
+            {
+                id: 2, title: "Build Real Things", color: "m2",
+                desc: "From reading cookbooks to actually cooking — code that runs, connects to a DB, and lives in a container.",
+                tags: [{ t: "Linked Lists", c: "blue" }, { t: "Trees", c: "blue" }, { t: "Docker", c: "teal" }, { t: "FastAPI", c: "purple" }],
+                weeks: [
+                    {
+                        title: "Week 5 — Stacks, Queues & Linked Lists", goal: "Master pointer manipulation — the hardest conceptual jump so far", skills: [
+                            {
+                                name: "Stacks & Queues (Monotonic)", pills: [{ t: "Tier 1", c: "blue" }, { t: "20 problems", c: "gray" }], why: "Monotonic stacks solve 'next greater/smaller element' in O(n). High-frequency pattern in interviews.",
+                                learn: ["Monotonic increasing/decreasing stacks", "Next Greater Element pattern", "Queue-based BFS groundwork", "Deque in Java for stack and queue"],
+                                practice: ["LC 20, 155, 739, 84, 42", "LC 853, 901, 232, 622", "LC 1944, 496, 503, 1438"]
+                            },
+                            {
+                                name: "Linked Lists", pills: [{ t: "Tier 1", c: "blue" }, { t: "15 problems", c: "gray" }], why: "Tests holding multiple pointers simultaneously — directly translates to understanding databases and memory allocators.",
+                                learn: ["Singly vs doubly, dummy head technique", "Reversal (iterative and recursive)", "Fast/slow pointer cycle detection (Floyd's)", "Merging two sorted lists"],
+                                practice: ["LC 206, 21, 141, 19, 142", "LC 234, 138, 2, 143"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 6 — Trees & Hierarchies", goal: "Fluent recursive and iterative traversal — foundation for graphs", skills: [
+                            {
+                                name: "Binary Trees & BSTs", pills: [{ t: "Tier 1", c: "blue" }, { t: "Medium–High", c: "gray" }, { t: "30 problems", c: "gray" }], why: "Trees are everywhere: file systems, JSON, database indexes, DOM. Recursion clicks here — making graphs (month 3) far easier.",
+                                learn: ["Traversals: inorder, preorder, postorder (recursive AND iterative)", "BFS level-order with queue", "BST: insert, delete, search, validate", "Tree construction from traversal arrays", "Lowest Common Ancestor", "Diameter / height / balance checking"],
+                                practice: ["LC 104, 100, 226, 572, 235", "LC 102, 199, 230, 105, 124", "LC 98, 543, 110, 297, 1448"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 7 — Docker & Containerization", goal: "Package any application so it runs identically anywhere", skills: [
+                            {
+                                name: "Docker Core Concepts", pills: [{ t: "Tier 1", c: "teal" }, { t: "2–3 days", c: "gray" }], why: "Docker is like a lunchbox — works the same at home, friend's, or cloud. Every deployment assumes Docker familiarity.",
+                                learn: ["Images vs containers, layer caching", "Dockerfile: FROM, COPY, RUN, CMD, EXPOSE", "Volumes for persistent data", "Port mapping and container networking"],
+                                practice: ["Write Dockerfile for a Python script", "Build and run without Python on host"]
+                            },
+                            {
+                                name: "Multi-Stage Builds & Compose", pills: [{ t: "Tier 1", c: "teal" }, { t: "2 days", c: "gray" }], why: "Multi-stage keeps production images small. Compose runs app + database + cache with one command.",
+                                learn: ["Separate build and runtime stages", "Minimal bases: Alpine, distroless", "docker-compose.yml: multiple services", "Private networks between containers"],
+                                practice: ["Multi-stage Dockerfile for Python app", "docker-compose.yml: Python app + PostgreSQL"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 8 — Your First Real API", goal: "Build, run, and containerize a working backend with a database", skills: [
+                            {
+                                name: "FastAPI: Routes, Pydantic & DB", pills: [{ t: "Tier 1", c: "purple" }, { t: "Low–Medium", c: "gray" }, { t: "5 days", c: "gray" }], why: "An API is like a waiter: frontend asks, API goes to the database, brings back the result. FastAPI is the standard for new Python backends.",
+                                learn: ["Routing: GET, POST, PUT, DELETE", "Pydantic models: request/response validation", "Path/query parameters, request bodies", "PostgreSQL with SQLAlchemy/SQLModel", "Async endpoints with async def", "Auto docs via /docs (Swagger UI)"],
+                                practice: ["Build To-Do List API: full CRUD with PostgreSQL", "Input validation via Pydantic", "Containerize with docker-compose", "Test via /docs Swagger UI"]
+                            }
+                        ]
+                    }
+                ],
+                checkpoint: "65 more DSA problems (110 total). Working To-Do API with CRUD, PostgreSQL, running in Docker. Clean READMEs, no secrets in git."
+            },
+            {
+                id: 3, title: "AI Integration & Cloud", color: "m3",
+                desc: "Changes your resume from 'okay student' to 'understands where the industry is heading.'",
+                tags: [{ t: "Graphs", c: "blue" }, { t: "Heaps", c: "blue" }, { t: "RAG/LangChain", c: "purple" }, { t: "AWS", c: "teal" }, { t: "Next.js", c: "blue" }],
+                weeks: [
+                    {
+                        title: "Week 9 — Graphs & Heaps", goal: "Graphs are maps, heaps are magic priority lists", skills: [
+                            {
+                                name: "Graphs: Traversal & Shortest Paths", pills: [{ t: "Tier 1", c: "blue" }, { t: "25 problems", c: "gray" }], why: "Graph traversal powers dependency resolution, social networks, recommendation systems, routing.",
+                                learn: ["Adjacency list vs matrix", "BFS/DFS on graphs (visited set for cycles)", "Topological sort (Kahn's algorithm)", "Cycle detection in directed/undirected", "Dijkstra's algorithm", "Union-Find (DSU)"],
+                                practice: ["LC 200, 133, 207, 210, 261", "LC 743, 1631, 778, 1584", "LC 547, 684, 1319, 323"]
+                            },
+                            {
+                                name: "Heaps / Priority Queues", pills: [{ t: "Tier 1", c: "blue" }, { t: "15 problems", c: "gray" }], why: "Answer 'what's the biggest/smallest K things efficiently' — behind leaderboards, scheduling, Dijkstra's.",
+                                learn: ["PriorityQueue: min-heap, custom Comparator", "Top-K pattern: maintain heap of size K", "Merging K sorted lists", "Two-heap technique (median-finding)"],
+                                practice: ["LC 215, 347, 23, 295, 973", "LC 621, 767, 1046, 1845"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 10 — AI Engineering: RAG & LangChain", goal: "Let an AI answer questions using YOUR documents", skills: [
+                            {
+                                name: "LLM APIs, Embeddings & RAG", pills: [{ t: "Tier 1 — Critical", c: "purple" }, { t: "Medium", c: "gray" }, { t: "6–7 days", c: "gray" }], why: "RAG is the most-used AI pattern in production. Not knowing this in 2026 is the new 'doesn't know HTTP requests.'",
+                                learn: ["LLM API calls: messages, system prompts, temperature", "Embeddings: text → vectors representing meaning", "Vector similarity search (cosine similarity)", "Chunking strategies with overlap", "Vector DBs: ChromaDB or pgvector", "LangChain: chains, prompt templates, LCEL", "Document → chunk → embed → store → retrieve → answer pipeline"],
+                                practice: ["Build PDF Q&A chatbot with RAG", "Add /ask endpoint to FastAPI project", "Experiment with chunk sizes (200 vs 1000)", "Add source attribution to answers"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 11 — AWS Cloud Fundamentals", goal: "Rent a computer that's always on and run your app on it", skills: [
+                            {
+                                name: "AWS: IAM, EC2, S3, VPC", pills: [{ t: "Tier 1", c: "teal" }, { t: "Medium", c: "gray" }, { t: "6 days", c: "gray" }], why: "Infrastructure literacy is a baseline expectation. AWS concepts transfer directly to GCP and Azure.",
+                                learn: ["IAM: users, roles, policies, least privilege", "EC2: launch VM, SSH, security groups", "S3: buckets, public vs private access", "VPC basics: public vs private subnets", "Elastic IPs and basic DNS"],
+                                practice: ["Create IAM user with custom policy", "Launch EC2 t2.micro, install Docker", "Deploy AI chatbot on EC2", "Create S3 bucket with public file", "Confirm API reachable from browser"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 12 — Frontend with Next.js", goal: "Give your project a face — without a UI, your work is invisible", skills: [
+                            {
+                                name: "Next.js, Tailwind & API Connection", pills: [{ t: "Tier 1", c: "blue" }, { t: "Medium", c: "gray" }, { t: "6 days", c: "gray" }], why: "A backend with no frontend is invisible. Next.js + Tailwind lets you make something polished.",
+                                learn: ["App Router: pages, layouts, navigation", "Client vs server components", "Fetching data from FastAPI backend", "Tailwind CSS: utility classes, responsiveness", "Forms: controlled inputs, loading/error states", "Streaming responses (SSE)", "Deploying to Vercel"],
+                                practice: ["Build chat interface: input, history, Ask button", "Connect to AI chatbot API on EC2", "Loading spinner while waiting", "Style with Tailwind (mobile responsive)", "Deploy frontend to Vercel"]
+                            }
+                        ]
+                    }
+                ],
+                checkpoint: "40 more DSA (150 total). Working AI-powered web app: users open website, reference a document, ask questions. Backend on AWS EC2, frontend on Vercel. IAM, EC2, S3, VPC understood."
+            },
+            {
+                id: 4, title: "Ship the Capstone", color: "m4",
+                desc: "Everything from 3 months comes together into one flagship project.",
+                tags: [{ t: "Dynamic Programming", c: "red" }, { t: "CI/CD", c: "teal" }, { t: "Capstone", c: "purple" }, { t: "Resume", c: "amber" }],
+                weeks: [
+                    {
+                        title: "Week 13 — Dynamic Programming & Mocks", goal: "Demystify DP — remember every dead end so you never repeat work", skills: [
+                            {
+                                name: "Dynamic Programming", pills: [{ t: "Tier 1 — Hardest", c: "red" }, { t: "High", c: "gray" }, { t: "30 problems", c: "gray" }], why: "DP is the topic students fear most and the one that most reliably separates candidates in hard interview rounds.",
+                                learn: ["Memoization (top-down) vs Tabulation (bottom-up)", "1D DP: climbing stairs, house robber", "0/1 Knapsack and variants", "Unbounded Knapsack (coin change)", "LCS and string DP (edit distance)", "Interval DP, 2D grid DP"],
+                                practice: ["LC 70, 198, 91, 322, 416", "LC 1143, 72, 5, 647, 1035", "LC 64, 62, 95, 312, 1039", "Unassisted speed mocks: 2 mediums in 45 min"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 14 — CI/CD Pipelines", goal: "Make your code deploy itself every time you push", skills: [
+                            {
+                                name: "GitHub Actions", pills: [{ t: "Tier 1", c: "teal" }, { t: "Medium", c: "gray" }, { t: "5 days", c: "gray" }], why: "Every push triggers tests, builds, and deployment. A green CI badge signals professional habits.",
+                                learn: ["YAML syntax: workflows, jobs, steps, triggers", "Linters (Ruff, ESLint) in CI", "pytest suite on every push", "Build and push Docker images", "GitHub Secrets for credentials", "Auto-deploy: SSH into EC2 on merge to main"],
+                                practice: ["Add .github/workflows/ci.yml", "Pipeline: lint → test → build → push", "Second workflow: auto-deploy on merge", "Zero manual deployment steps"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 15 — The Capstone Project", goal: "One project that uses everything — the resume centerpiece", skills: [
+                            {
+                                name: "Full-Stack AI Application", pills: [{ t: "Flagship", c: "purple" }, { t: "High", c: "gray" }, { t: "7 days", c: "gray" }], why: "A single project demonstrably using every skill from months 1–4. The architecture diagram gets past a recruiter's first scan.",
+                                learn: ["Backend: FastAPI + AI/RAG", "Database: PostgreSQL + pgvector/ChromaDB", "Cache: Redis. AI: LLM API integration", "Frontend: Next.js + Tailwind on Vercel", "Infra: Docker + Compose, AWS EC2/VPC", "CI/CD: GitHub Actions, fully automated", "Docs: Architecture diagram + 2-min demo video"],
+                                practice: ["AI job tracker, Document intelligence platform, or Code review assistant", "Architecture diagram with Excalidraw", "Demo video in README"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 16 — Job Selection Readiness", goal: "Convert four months of work into interview calls", skills: [
+                            {
+                                name: "Resume & LinkedIn", pills: [{ t: "Critical", c: "amber" }, { t: "3 days", c: "gray" }], why: "Recruiters spend seconds per resume. One page, every bullet quantified, links clickable.",
+                                learn: ["Strictly 1 page, XYZ formula bullets", "Clickable links: GitHub, LinkedIn, portfolio", "List capstone prominently", "LinkedIn: AI + Full Stack headline, not 'Student'", "Post 60-second demo video"],
+                                practice: ["5+ applications per day on Wellfound/LinkedIn", "Cold-email 3 startup founders per week", "2 mock interviews: 1 DSA, 1 behavioral"]
+                            }
+                        ]
+                    }
+                ],
+                checkpoint: "180+ DSA problems. One capstone: full-stack, AI-integrated, containerized, CI/CD, on AWS. Resume 1 page with quantified bullets. Applications going out daily."
+            },
+            {
+                id: 5, title: "System Design & Advanced AI", color: "m5",
+                desc: "The 4-month foundation made you hireable. This month makes you the candidate they fight over.",
+                tags: [{ t: "System Design", c: "blue" }, { t: "Agents", c: "purple" }, { t: "TypeScript", c: "teal" }, { t: "Testing", c: "teal" }, { t: "Security", c: "green" }],
+                weeks: [
+                    {
+                        title: "Week 17 — System Design Fundamentals", goal: "Design 5 real systems from scratch", skills: [
+                            {
+                                name: "Core System Design Concepts", pills: [{ t: "Tier 2 — Highly valuable", c: "blue" }, { t: "High", c: "gray" }, { t: "7 days", c: "gray" }], why: "Every interview above entry level asks 'design X.' Fluency through repetition: learn → diagram.",
+                                learn: ["CAP theorem", "Load balancing: round robin, consistent hashing", "Caching: write-through, write-back, CDNs", "Message queues: Kafka/RabbitMQ", "Database scaling: read replicas, sharding", "Rate limiting: token bucket, sliding window", "API gateway patterns"],
+                                practice: ["Design URL shortener (Bitly)", "Notification system (push + email + SMS)", "Rate limiter (token bucket)", "Search autocomplete (trie + cache)", "Scale your capstone to 1M users"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 18 — Advanced AI: Agents & Evals", goal: "From 'AI that answers' to 'AI that takes actions and can be measured'", skills: [
+                            {
+                                name: "Agentic AI with LangGraph", pills: [{ t: "Critical for 2026", c: "purple" }, { t: "Medium–High", c: "gray" }], why: "Basic RAG is now table stakes. Agents that plan, use tools, and loop — that's what AI companies actually build.",
+                                learn: ["ReAct pattern: reason, act, observe, repeat", "Tool calling: function schemas for LLM", "LangGraph: stateful graph-based workflows", "Memory: short-term, long-term, episodic", "Agent failure handling: retries, fallbacks"],
+                                practice: ["Build research agent with 2+ tools", "Agent loops until enough info", "Produces final answer with sources"]
+                            },
+                            {
+                                name: "AI Evaluation (Evals)", pills: [{ t: "Critical for 2026", c: "purple" }, { t: "Medium", c: "gray" }], why: "If you can answer 'what's your RAG hallucination rate?' with real numbers, you're in a tiny group of applicants.",
+                                learn: ["Why evals matter: LLMs are non-deterministic", "Metrics: accuracy, faithfulness, relevance, latency", "RAGAS framework", "Building a 50-question golden dataset", "Running evals in CI/CD"],
+                                practice: ["Build 50-question golden dataset", "Run RAGAS metrics", "Document baseline, improve, re-measure"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 19 — TypeScript & Testing", goal: "Write code the way real engineering teams write it", skills: [
+                            {
+                                name: "TypeScript (Strict) + Zod", pills: [{ t: "Tier 2", c: "teal" }, { t: "1 week", c: "gray" }], why: "TypeScript is not optional in serious codebases. It catches entire categories of bugs before runtime.",
+                                learn: ["Basic types, interfaces, type aliases", "Generics", "Discriminated unions for state modeling", "Utility types: Partial, Pick, Omit, Record", "Zod: runtime validation schemas"],
+                                practice: ["Convert Next.js frontend to TypeScript strict", "Define Zod schemas matching Pydantic models", "Refactor 3 components with discriminated unions"]
+                            },
+                            {
+                                name: "Testing: pytest + Playwright", pills: [{ t: "Tier 2", c: "teal" }, { t: "3–4 days", c: "gray" }], why: "Tests in your portfolio projects are a rare, immediately noticed signal.",
+                                learn: ["pytest: fixtures, parametrize, assert", "TestClient for FastAPI routes", "Mocking external API calls", "Playwright: browser automation, e2e tests"],
+                                practice: ["10+ pytest tests for FastAPI routes", "1 Playwright e2e test for core flow", "Add both to CI pipeline + coverage badge"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 20 — Observability & Security", goal: "Know when your app breaks before users tell you", skills: [
+                            {
+                                name: "Observability", pills: [{ t: "Solid addition", c: "green" }, { t: "3 days", c: "gray" }], why: "Logs tell you what happened. Metrics tell you how bad. Adding a dashboard transforms your capstone.",
+                                learn: ["Structured logging (structlog)", "Sentry for error tracking", "Prometheus metrics + Grafana dashboards", "Health check endpoints"],
+                                practice: ["Add JSON logging, connect Sentry", "Prometheus + Grafana via docker-compose", "/health endpoint + Grafana screenshot in README"]
+                            },
+                            {
+                                name: "Security: OWASP + Prompt Injection", pills: [{ t: "Solid addition", c: "green" }, { t: "3 days", c: "gray" }], why: "Every engineer is responsible for not shipping vulnerabilities. Knowing both SQL injection AND prompt injection is rare.",
+                                learn: ["OWASP Top 10 overview", "JWT: how it works, common failures", "CORS configuration", "Rate limiting at API level", "Prompt injection mitigations"],
+                                practice: ["Audit capstone for SQL injection", "Add CORS + rate limiting", "Write 3 adversarial prompts, add sanitization"]
+                            }
+                        ]
+                    }
+                ],
+                checkpoint: "System design fluency (5 diagrams). Agentic AI project. RAGAS eval suite. TypeScript strict frontend. 10+ tests in CI. Observability dashboard + security hardening. 230+ DSA."
+            },
+            {
+                id: 6, title: "Open Source & Specialisation", color: "m6",
+                desc: "The gap between students who get calls and those who don't: proof that someone else uses your work.",
+                tags: [{ t: "Open Source", c: "purple" }, { t: "Specialise", c: "blue" }, { t: "Distribution", c: "amber" }, { t: "Interview Prep", c: "amber" }],
+                weeks: [
+                    {
+                        title: "Week 21 — Open Source Contribution", goal: "2 merged PRs in 1000+ star repositories", skills: [
+                            {
+                                name: "Contributing to Real Projects", pills: [{ t: "High value — rare signal", c: "purple" }, { t: "Medium", c: "gray" }, { t: "7–10 days", c: "gray" }], why: "A merged PR is a reference from a real engineering team — something personal projects cannot replicate.",
+                                learn: ["Choose repos: LangChain, FastAPI, Pydantic, Next.js", "Filter: 'good first issue' + 'help wanted'", "Read CONTRIBUTING.md first", "Comment on issue before starting", "Week 1: small clean PR (docs/test/bug fix)", "Week 2: slightly larger 'good first issue'"],
+                                practice: ["2 merged PRs in 1000+ star repos", "Both PR links on resume under 'Open Source'"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 22 — Choose Your Specialisation", goal: "Pick one direction and go deep", skills: [
+                            { name: "Option A: AI Infrastructure", pills: [{ t: "Highest salary ceiling", c: "blue" }], why: "Build the systems that run AI, not just systems that call AI APIs.", learn: ["vLLM and Triton Inference Server", "Quantization, request batching, response caching", "MLflow experiment tracking"], practice: [] },
+                            { name: "Option B: Backend & Distributed", pills: [{ t: "Deepest moat", c: "teal" }], why: "Hard to learn, impossible to fake, always in demand.", learn: ["Kafka: event streaming, partitions, consumer groups", "gRPC for inter-service communication", "Database sharding and replication"], practice: [] },
+                            { name: "Option C: Full-Stack Product", pills: [{ t: "Best for startups", c: "green" }], why: "One-person team that ships end-to-end.", learn: ["Advanced React: compound components, portals", "Stripe: payments, subscriptions, webhooks", "PostHog/Mixpanel: user analytics"], practice: [] }
+                        ]
+                    },
+                    {
+                        title: "Week 23 — Get Real Users", goal: "10 real users > 10,000 GitHub stars", skills: [
+                            {
+                                name: "Distribution & Blogging", pills: [{ t: "Good addition", c: "amber" }, { t: "5–6 days", c: "gray" }], why: "A project with actual users demonstrates product thinking. Writing compounds over time.",
+                                learn: ["Post on r/webdev, Product Hunt", "Share in college groups", "60-second demo video", "Goal: 10 signups + 3 feedback items", "2 blog posts on Hashnode/dev.to"], practice: []
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 24 — Interview Preparation Sprint", goal: "Technical interviews → final round. Behavioural → the offer.", skills: [
+                            {
+                                name: "DSA Final Push + STAR Stories", pills: [{ t: "300 problems", c: "gray" }, { t: "6 STAR stories", c: "amber" }], why: "At 300 problems with pattern mastery, you can clear most SWE coding rounds. STAR stories prevent losing offers in final rounds.",
+                                learn: ["Complete NeetCode 250", "2 timed mocks per week, no AI", "Focus remaining on DP, graphs, tries", "Prepare 6 STAR stories: own project end-to-end, multi-day debugging, team under pressure, learning fast, disagreement, mistake"], practice: []
+                            }
+                        ]
+                    }
+                ],
+                checkpoint: "2 merged PRs in 1000+ star repos. Specialisation lane with initial skills. Real users (10+ signups). 2 blog posts live. 300 DSA problems. 6 STAR stories rehearsed."
+            },
+            {
+                id: 7, title: "Second Flagship & Application Blitz", color: "m7",
+                desc: "Conversion month. Land your first real internship, freelance client, or PPO conversation.",
+                tags: [{ t: "Agentic AI", c: "purple" }, { t: "Personal Brand", c: "green" }, { t: "Applications", c: "amber" }],
+                weeks: [
+                    {
+                        title: "Week 25 — Second Flagship: Agentic AI App", goal: "Prove you've worked with agents, not just RAG", skills: [
+                            {
+                                name: "Agentic AI Application", pills: [{ t: "Flagship #2", c: "purple" }, { t: "High", c: "gray" }, { t: "7 days", c: "gray" }], why: "Proves you understand the architectural patterns that matter most in 2026: agent loops, tool use, async tasks, real-time updates.",
+                                learn: ["LangGraph for agent orchestration", "pgvector for persistent agent memory", "Celery + Redis for async task queue", "WebSocket for real-time progress", "Architecture diagram + 3-min demo video"],
+                                practice: ["AI job application agent, OR", "AI code review bot (GitHub App), OR", "Multi-agent research tool"]
+                            }
+                        ]
+                    },
+                    {
+                        title: "Week 26 — Personal Brand Finalization", goal: "Recruiters spend seconds on a profile — make every second count", skills: [
+                            {
+                                name: "GitHub + LinkedIn + Portfolio", pills: [{ t: "Brand", c: "green" }, { t: "5 days", c: "gray" }], why: "LinkedIn (find you), portfolio (verify you), GitHub (prove you).",
+                                learn: ["GitHub profile README + pinned repos", "Tech stack badges, architecture diagrams", "LinkedIn headline: AI + Full Stack Engineer", "Portfolio site: Next.js on Vercel, minimal", "Codolio: sync LeetCode + GitHub stats"], practice: []
+                            }
+                        ]
+                    },
+                    {
+                        title: "Weeks 27–28 — Application Blitz & Networking", goal: "50 applications, referral-focused networking", skills: [
+                            {
+                                name: "Where to Apply & How to Network", pills: [{ t: "Execution", c: "amber" }, { t: "2 weeks", c: "gray" }], why: "50 well-targeted applications outperform 200 generic ones. Referrals convert 4x better.",
+                                learn: ["Wellfound: AI startups, filter 'actively hiring'", "LinkedIn Easy Apply: 5+ per day", "Direct applications: 20 target companies", "Cold email: 3 founders/week, under 100 words", "Alumni networking via LinkedIn", "1+ tech meetup, genuine engagement on X/Twitter"], practice: []
+                            }
+                        ]
+                    }
+                ],
+                checkpoint: "2 flagship projects live. 2 merged PRs. 300+ DSA. 2 blog posts. GitHub, LinkedIn, portfolio polished. 50 targeted applications + active networking. Stronger than ~90% of non-IIT applicants for AI/SWE roles in 2026."
+            }
+        ];
+
+        // ===== RENDER =====
+        const roadmap = document.getElementById('roadmap');
+        const navMonths = document.getElementById('navMonths');
+
+        months.forEach(m => {
+            // Nav pill
+            const np = document.createElement('a');
+            np.className = 'nav-pill';
+            np.href = `#month-${m.id}`;
+            np.textContent = `M${m.id}`;
+            np.title = m.title;
+            navMonths.appendChild(np);
+
+            // Card
+            const card = document.createElement('div');
+            card.className = 'month-card';
+            card.id = `month-${m.id}`;
+
+            const tagsHtml = m.tags.map(t => `<span class="pill pill-${t.c}">${t.t}</span>`).join('');
+
+            card.innerHTML = `
+    <div class="month-header" onclick="this.parentElement.classList.toggle('open')">
+      <div class="month-num ${m.color}">${m.id}</div>
+      <div class="month-info">
+        <div class="month-title">${m.title}</div>
+        <div class="month-desc">${m.desc}</div>
+      </div>
+      <div class="month-tags">${tagsHtml}</div>
+      <span class="expand-icon">▼</span>
+    </div>
+    <div class="month-body">
+      <div class="month-content">
+        ${m.weeks.map(w => `
+          <div class="week">
+            <div class="week-title">${w.title}</div>
+            ${w.goal ? `<div class="week-goal">${w.goal}</div>` : ''}
+            ${w.skills.length > 1 ? '<div class="skill-grid">' : ''}
+            ${w.skills.map(s => `
+              <div class="skill">
+                <div class="skill-name">${s.name}</div>
+                <div class="skill-meta">${s.pills.map(p => `<span class="pill pill-${p.c}">${p.t}</span>`).join('')}</div>
+                ${s.why ? `<div class="skill-why">${s.why}</div>` : ''}
+                ${s.learn && s.learn.length ? `
+                  <details class="skill-details">
+                    <summary>What to learn</summary>
+                    <ul>${s.learn.map(l => `<li>${l}</li>`).join('')}</ul>
+                  </details>` : ''}
+                ${s.practice && s.practice.length ? `
+                  <details class="skill-details">
+                    <summary>Practice</summary>
+                    <ul>${s.practice.map(p => `<li>${p}</li>`).join('')}</ul>
+                  </details>` : ''}
+              </div>
+            `).join('')}
+            ${w.skills.length > 1 ? '</div>' : ''}
+          </div>
+        `).join('')}
+        ${m.checkpoint ? `
+          <div class="checkpoint">
+            <div class="checkpoint-title">✓ End of Month ${m.id} — Checkpoint</div>
+            <p>${m.checkpoint}</p>
+          </div>` : ''}
+      </div>
+    </div>
+  `;
+            roadmap.appendChild(card);
+        });
+
+        // Active nav highlighting on scroll
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    document.querySelectorAll('.nav-pill').forEach(p => p.classList.remove('active'));
+                    const id = e.target.id;
+                    const pill = document.querySelector(`.nav-pill[href="#${id}"]`);
+                    if (pill) pill.classList.add('active');
+                }
+            });
+        }, { threshold: 0.3 });
+
+        document.querySelectorAll('.month-card').forEach(c => observer.observe(c));
+    </script>
+</body>
+
+</html>

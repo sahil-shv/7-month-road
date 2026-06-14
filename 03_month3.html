@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="month-section">
+<div class="month-banner">
+  <div class="month-num">Month 3 of 7</div>
+  <h2>AI integration &amp; cloud</h2>
+  <div class="month-desc">The month that changes your resume from "okay student" to "this person understands where the industry is heading." AI + cloud is the combination every company wants in 2026.</div>
+</div>
+
+<div class="intro-text">
+This month has three parallel goals: finish the hardest remaining DSA topic before graphs (heaps), connect your API to a real AI model with retrieval-augmented generation (RAG), and deploy everything to AWS. By the end of the month your to-do API from month 2 becomes an AI-powered application with a real frontend, live on the internet.
+</div>
+
+<!-- WEEK 9 -->
+<div class="week-header">
+  <h3>Week 9 &mdash; Graphs &amp; heaps</h3>
+  <div class="week-theme">Goal: graphs are maps, heaps are magic priority lists &mdash; together they power Maps, feeds, and routing</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Graphs: representation, traversal, shortest paths</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">25 problems</span>
+  </div>
+  <div class="why-it-matters">
+    Graph traversal is the single most reused pattern in system design too &mdash; dependency resolution, social networks, recommendation systems, and routing all reduce to graph problems. BFS/DFS fluency from month 2's trees transfers directly here.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Representations: adjacency list (preferred) vs adjacency matrix</li>
+    <li>BFS and DFS on graphs (vs trees: need a visited set to avoid cycles)</li>
+    <li>Topological sort (Kahn's algorithm using in-degrees)</li>
+    <li>Cycle detection in directed and undirected graphs</li>
+    <li>Dijkstra's algorithm for shortest paths (uses a heap &mdash; ties into the next card)</li>
+    <li>Union-Find (Disjoint Set Union) for connectivity problems</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (25 total)</div>
+    <ul>
+      <li>LC 200, 133, 207, 210, 261 &mdash; core traversal &amp; topo sort</li>
+      <li>LC 743, 1631, 778, 1584 &mdash; Dijkstra/weighted shortest path</li>
+      <li>LC 547, 684, 1319, 323 &mdash; Union-Find</li>
+      <li>Remaining 12: NeetCode "Graphs" module, complete in order</li>
+    </ul>
+  </div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Heaps / Priority Queues</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1</span>
+    <span class="pill pill-gray">15 problems</span>
+  </div>
+  <div class="why-it-matters">
+    Heaps answer "what's the biggest/smallest/closest K things, efficiently, as data streams in" &mdash; the exact problem behind real-time leaderboards, task scheduling, and Dijkstra's algorithm above.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Java's <code>PriorityQueue</code>: default min-heap, custom Comparator for max-heap</li>
+    <li>Top-K pattern: maintain a heap of size K</li>
+    <li>Merging K sorted lists using a heap</li>
+    <li>Two-heap technique (median-finding)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">NeetCode "Heap / Priority Queue" playlist</span> &mdash; visual walkthroughs of every pattern above</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Practice (15 total)</div>
+    <ul>
+      <li>LC 215, 347, 23, 295, 973 &mdash; core set</li>
+      <li>LC 621, 767, 1046, 1845 &mdash; scheduling/streaming variants</li>
+      <li>Remaining 6: NeetCode "Heap" module</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- WEEK 10 -->
+<div class="week-header">
+  <h3>Week 10 &mdash; AI engineering: RAG &amp; LangChain</h3>
+  <div class="week-theme">Goal: let an AI model answer questions using YOUR documents, not just its training data</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">LLM APIs, embeddings, and Retrieval-Augmented Generation (RAG)</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-purple">Tier 1 &mdash; Critical for 2026</span>
+    <span class="pill pill-gray">Difficulty: Medium</span>
+    <span class="pill pill-gray">Time: 6&ndash;7 days</span>
+  </div>
+  <div class="why-it-matters">
+    Calling an LLM API is like calling a really smart friend through code &mdash; you send a question, get back an answer, but YOU decide what question gets asked and what information it has access to. RAG is the most-used AI pattern in production today: instead of an AI that only knows its training data, you give it access to your own documents. Not knowing how to do this in 2026 is the new "doesn't know how to make an HTTP request."
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Calling an LLM API (OpenAI, Anthropic, or Gemini): messages, system prompts, temperature, token limits</li>
+    <li>Embeddings: turning text into vectors that represent meaning</li>
+    <li>Vector similarity search (cosine similarity) &mdash; how "similar meaning" is measured mathematically</li>
+    <li>Chunking strategies: splitting documents into retrievable pieces, with overlap</li>
+    <li>Vector databases: ChromaDB (easiest to start with) or pgvector (integrates with your existing Postgres)</li>
+    <li>LangChain: chains, prompt templates, output parsers, and LCEL (LangChain Expression Language)</li>
+    <li>Putting it together: a document &rarr; chunk &rarr; embed &rarr; store &rarr; retrieve &rarr; answer pipeline</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">OpenAI API documentation &mdash; "Quickstart"</span> &mdash; start here regardless of which provider you ultimately use, the concepts are universal</li>
+    <li><span class="res-name">LangChain official docs &mdash; "RAG" tutorial section</span> &mdash; follow the exact RAG quickstart end to end</li>
+    <li><span class="res-name">DeepLearning.AI &mdash; "LangChain for LLM Application Development" (free short course)</span> &mdash; built by the LangChain team, very high quality</li>
+    <li><span class="res-name">Andrej Karpathy &mdash; "Let's build the GPT Tokenizer" / "Intro to LLMs" (YouTube)</span> &mdash; for understanding what's actually happening under the hood, not just calling APIs</li>
+    <li><span class="res-name">ChromaDB getting started guide</span> &mdash; simplest vector DB to set up locally</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable / practice project</div>
+    <ul>
+      <li>Build a PDF Question-Answering chatbot: upload a PDF, the app chunks and embeds it, stores vectors in ChromaDB, and answers questions citing the relevant chunks</li>
+      <li>Add this as a new endpoint to your month-2 FastAPI project (e.g. <code>/ask</code> route)</li>
+      <li>Experiment: change chunk size from 200 to 1000 tokens and observe how answer quality changes</li>
+      <li>Add source attribution: every answer should reference which chunk/page it came from</li>
+    </ul>
+  </div>
+</div>
+
+<!-- WEEK 11 -->
+<div class="week-header">
+  <h3>Week 11 &mdash; AWS cloud fundamentals</h3>
+  <div class="week-theme">Goal: rent a computer that's always on, anywhere in the world, and run your app on it</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">AWS: IAM, EC2, S3, and VPC fundamentals</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-teal">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Medium</span>
+    <span class="pill pill-gray">Time: 6 days</span>
+  </div>
+  <div class="why-it-matters">
+    Infrastructure literacy is now a baseline expectation, not a specialization. AWS dominates cloud market share, and its concepts (IAM roles, VPCs, security groups) transfer directly to GCP and Azure. By the end of this week, your AI chatbot from week 10 should be reachable from any browser, anywhere.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>IAM (Identity &amp; Access Management): users, roles, policies, the principle of least privilege</li>
+    <li>EC2: launching a virtual server, SSH access, security groups (firewall rules)</li>
+    <li>S3: object storage &mdash; buckets, public vs private access, serving static files</li>
+    <li>VPC basics: what a private network is, public vs private subnets, why they matter (full VPC design comes in month 5/6 if you choose the cloud specialization)</li>
+    <li>Elastic IPs and basic DNS pointing (optional: connect a free domain)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">AWS Skill Builder (free tier courses)</span> &mdash; "AWS Cloud Practitioner Essentials" gives the conceptual map</li>
+    <li><span class="res-name">"AWS for Beginners" &mdash; freeCodeCamp (YouTube, full course)</span> &mdash; hands-on labs for EC2, S3, IAM</li>
+    <li><span class="res-name">AWS Free Tier documentation</span> &mdash; know exactly what's free so you don't get billed unexpectedly</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable / practice</div>
+    <ul>
+      <li>Create an IAM user with a custom policy (not root account) for all further AWS work</li>
+      <li>Launch an EC2 instance (free tier t2.micro), SSH in, install Docker</li>
+      <li>Deploy your week-10 AI chatbot (Docker container) onto this EC2 instance</li>
+      <li>Create an S3 bucket, upload a test file, make it publicly readable via a bucket policy</li>
+      <li>Confirm your AI chatbot API is reachable from your laptop browser via the EC2 public IP</li>
+    </ul>
+  </div>
+</div>
+
+<!-- WEEK 12 -->
+<div class="week-header">
+  <h3>Week 12 &mdash; Frontend with Next.js</h3>
+  <div class="week-theme">Goal: give your project a face &mdash; without a UI, your work is invisible to recruiters</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Next.js, Tailwind CSS, and connecting to your API</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Tier 1 &mdash; Must learn</span>
+    <span class="pill pill-gray">Difficulty: Medium</span>
+    <span class="pill pill-gray">Time: 6 days</span>
+  </div>
+  <div class="why-it-matters">
+    A backend with no frontend is a project nobody can see. Next.js is the standard React framework for 2026 &mdash; used by startups and large companies alike. Tailwind lets you make something look polished without being a designer. By the end of this week your AI chatbot has a real chat interface, deployed and clickable from anywhere.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Next.js App Router: pages, layouts, navigation</li>
+    <li>Client vs server components &mdash; when each is needed</li>
+    <li>Fetching data from your FastAPI backend (fetch API)</li>
+    <li>Tailwind CSS: utility classes for layout, spacing, color, responsiveness</li>
+    <li>Forms: controlled inputs, handling submission, displaying loading/error states</li>
+    <li>Streaming responses: showing AI answers as they're generated (Server-Sent Events)</li>
+    <li>Deploying to Vercel (free, connects directly to your GitHub repo)</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Next.js official "Learn" course (nextjs.org/learn)</span> &mdash; interactive, built by the Next.js team, the best starting point</li>
+    <li><span class="res-name">Tailwind CSS official docs &mdash; "Core Concepts"</span> &mdash; skim once, then reference as needed</li>
+    <li><span class="res-name">"Next.js + FastAPI" tutorial (search: Next.js FastAPI integration)</span> &mdash; specifically connects the two stacks you're using</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable / practice project</div>
+    <ul>
+      <li>Build a chat interface: text input, message history, "Ask" button</li>
+      <li>Connect it to your week-10/11 AI chatbot API (deployed on EC2)</li>
+      <li>Show a loading spinner while waiting for the AI response</li>
+      <li>Style with Tailwind: make it responsive (works on mobile width too)</li>
+      <li>Deploy the frontend to Vercel &mdash; you now have a live URL you can share with anyone</li>
+    </ul>
+  </div>
+</div>
+
+<div class="goal-box">
+  <div class="goal-title">End of month 3 &mdash; checkpoint</div>
+  <div class="goal-desc">
+    40 more DSA problems solved (150 total). A working AI-powered web application: users can open a website (deployed on Vercel), upload or reference a document, and ask it questions &mdash; the backend (FastAPI + RAG pipeline) runs on AWS EC2. This is now a genuine portfolio project with a live URL. IAM, EC2, S3, and basic VPC concepts are understood and used.
+  </div>
+</div>
+
+</div>
+</body>
+</html>

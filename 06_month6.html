@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="month-section">
+<div class="month-banner">
+  <div class="month-num">Month 6 of 7</div>
+  <h2>Open source &amp; specialisation</h2>
+  <div class="month-desc">The gap between students who get calls and those who don't comes down to one thing: do you have proof that someone other than you uses your work?</div>
+</div>
+
+<div class="intro-text">
+This month is about external validation. Two identical resumes &mdash; one with a merged pull request in a 1000-star repository, one without &mdash; the one with the PR gets the call. This month also asks you to choose a specialisation lane (AI infrastructure, backend/distributed systems, or full-stack product) so months 6 and 7 build depth in a coherent direction rather than scattering effort.
+</div>
+
+<!-- WEEK 21 -->
+<div class="week-header">
+  <h3>Week 21 &mdash; Open source contribution</h3>
+  <div class="week-theme">Goal: 2 merged PRs in repositories with 1000+ stars</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Contributing to real open-source projects</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-purple">High value &mdash; rare signal</span>
+    <span class="pill pill-gray">Difficulty: Medium</span>
+    <span class="pill pill-gray">Time: 7&ndash;10 days</span>
+  </div>
+  <div class="why-it-matters">
+    Open source tells an interviewer: you can read someone else's codebase, follow standards you didn't set, and communicate with a real team under real review. That's exactly what a job is. A merged PR is a reference from a real engineering team &mdash; something a personal project, however polished, cannot replicate.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Choose target repos aligned with your stack: LangChain, LlamaIndex, FastAPI, Pydantic, or Next.js itself</li>
+    <li>Filter issues by <code>label:"good first issue"</code> and <code>label:"help wanted"</code></li>
+    <li>Read CONTRIBUTING.md before writing a single line of code &mdash; every project has different standards</li>
+    <li>Comment on the issue first ("I'd like to work on this") before starting &mdash; avoids duplicate work and signals intent</li>
+    <li>Week 1 target: a small, clean PR &mdash; documentation fix, missing test, or small bug fix. Get it merged.</li>
+    <li>Week 2 target: a slightly larger "good first issue" feature, building on the trust from PR 1</li>
+    <li>Skip issues already claimed by maintainers in the comments; small clean PRs get merged faster than ambitious large ones</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"How to Contribute to Open Source" &mdash; opensource.guide (official GitHub guide)</span> &mdash; covers etiquette, finding projects, and PR workflow</li>
+    <li><span class="res-name">goodfirstissue.dev</span> &mdash; curated list of beginner-friendly issues across major repos</li>
+    <li><span class="res-name">CONTRIBUTING.md of your target repo</span> &mdash; always the primary source of truth for that specific project</li>
+  </ul>
+  <div class="practice-box">
+    <div class="sub-label">Deliverable</div>
+    <ul>
+      <li>2 merged PRs in repos with 1000+ GitHub stars</li>
+      <li>Both PR links added directly to your resume under a new "Open Source" section</li>
+    </ul>
+  </div>
+</div>
+
+<!-- WEEK 22 -->
+<div class="week-header">
+  <h3>Week 22 &mdash; Choose your specialisation lane</h3>
+  <div class="week-theme">Goal: pick one direction and go deep for the rest of the roadmap</div>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Option A &mdash; AI infrastructure engineer</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-blue">Highest salary ceiling by 2027</span>
+    <span class="pill pill-gray">Best for: AI-first companies, research labs</span>
+  </div>
+  <div class="why-it-matters">
+    Build the systems that run AI, not just systems that call AI APIs. This lane has the fewest qualified candidates and the highest ceiling.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Model serving basics: vLLM and Triton Inference Server &mdash; how models are served efficiently at scale</li>
+    <li>Latency optimization: quantization (reducing model precision), request batching, response caching</li>
+    <li>MLflow: experiment tracking &mdash; logging model versions, parameters, and metrics</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">vLLM official documentation &mdash; "Quickstart"</span></li>
+    <li><span class="res-name">MLflow official "Getting Started" tutorial</span></li>
+    <li><span class="res-name">Hugging Face "Optimizing LLM inference" guide</span> &mdash; covers quantization conceptually and practically</li>
+  </ul>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Option B &mdash; Backend &amp; distributed systems</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-teal">Deepest moat in software engineering</span>
+    <span class="pill pill-gray">Best for: FAANG, fintech, high-scale companies</span>
+  </div>
+  <div class="why-it-matters">
+    Hard to learn, impossible to fake in an interview, always in demand. This is the path with the most durable long-term value if you enjoy infrastructure problems.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Kafka: event streaming, topics, partitions, consumer groups</li>
+    <li>Microservices patterns: gRPC for inter-service communication, service-to-service auth</li>
+    <li>Database scaling in practice: sharding strategies, read replicas, replication lag handling</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"Kafka: The Definitive Guide" (free ebook from Confluent)</span> &mdash; chapters 1&ndash;4 cover what you need</li>
+    <li><span class="res-name">gRPC official documentation &mdash; "Quickstart" (Python)</span></li>
+    <li><span class="res-name">"Designing Data-Intensive Applications" &mdash; Kleppmann, chapters on replication and partitioning</span></li>
+  </ul>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Option C &mdash; Full-stack product engineer</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-green">Best for startups &amp; SaaS building</span>
+    <span class="pill pill-gray">Best for: startup jobs, freelancing</span>
+  </div>
+  <div class="why-it-matters">
+    Becomes a one-person team that can ship end-to-end. The most attractive profile to early-stage startups who need maximum output per person.
+  </div>
+  <div class="sub-label">What to learn</div>
+  <ul>
+    <li>Advanced React patterns: compound components, render props, portals</li>
+    <li>Stripe integration: payments, subscriptions, webhook handling (test mode)</li>
+    <li>Product analytics: PostHog or Mixpanel &mdash; tracking user behaviour and funnels</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">Stripe official documentation &mdash; "Billing Quickstart"</span></li>
+    <li><span class="res-name">PostHog official "Getting Started" guide</span> &mdash; generous free tier, good docs</li>
+    <li><span class="res-name">"Advanced React Patterns" &mdash; Kent C. Dodds (epicreact.dev, free articles)</span></li>
+  </ul>
+</div>
+
+<div class="note-box">
+  <span class="note-title">How to choose</span>
+  If you're drawn to the AI engineering work from months 3 and 5, Option A compounds directly on that. If your strongest interview performance has been DSA and you enjoy "how does this scale" questions, Option B. If you want to eventually build your own product or are targeting early-stage startups specifically, Option C. Whichever you pick, the deliverable from this week feeds directly into your second flagship project in month 7.
+</div>
+
+<!-- WEEK 23 -->
+<div class="week-header">
+  <h3>Week 23 &mdash; Get real users on your project</h3>
+  <div class="week-theme">Goal: 10 real users matters more than 10,000 GitHub stars</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">Distribution: getting people to actually use what you built</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-amber">Good addition</span>
+    <span class="pill pill-gray">3&ndash;4 days</span>
+  </div>
+  <div class="why-it-matters">
+    A project with actual users demonstrates product thinking, not just technical skill. Every interviewer eventually asks "did anyone use it?" &mdash; having a real answer changes the conversation.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Post your capstone (or month-3 project) on r/webdev, r/learnprogramming, and Product Hunt</li>
+    <li>Share in college WhatsApp/Discord groups &mdash; target something with genuine utility to other students (e.g. the LeetCode explainer or job tracker)</li>
+    <li>Record and post a 60-second demo video &mdash; no long intro, show the product working in the first 5 seconds</li>
+    <li>Goal: 10 signups + 3 pieces of written feedback (even critical feedback is valuable &mdash; document what you'd change)</li>
+  </ul>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Technical blogging</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-amber">Good addition</span>
+    <span class="pill pill-gray">2 posts this month</span>
+  </div>
+  <div class="why-it-matters">
+    Writing compounds over time. Two posts about real problems you solved outperform twenty tutorial summaries &mdash; it creates a Google footprint, demonstrates communication skills, and gives interviewers something to read before they meet you.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Post 1: a real debugging story from your capstone (e.g. "why my RAG pipeline kept giving wrong answers, and how I fixed it")</li>
+    <li>Post 2: what you learned building the agentic AI system in month 5</li>
+    <li>Platform: Hashnode (free, SEO-friendly, developer audience) &mdash; cross-post to dev.to for additional reach</li>
+    <li>Avoid generic "Introduction to X" posts &mdash; write about a specific problem and how you solved it</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"How to Write a Technical Blog Post" &mdash; freeCodeCamp guide</span></li>
+    <li><span class="res-name">Hashnode (hashnode.com)</span> &mdash; sign up, connect a custom domain if you have one</li>
+  </ul>
+</div>
+</div>
+
+<!-- WEEK 24 -->
+<div class="week-header">
+  <h3>Week 24 &mdash; Interview preparation sprint</h3>
+  <div class="week-theme">Goal: technical interviews get you to the final round; behavioural interviews get the offer</div>
+</div>
+
+<div class="skill-grid-2">
+<div class="skill-card">
+  <div class="skill-title">DSA final push</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-gray">Target: 300 problems</span>
+  </div>
+  <div class="why-it-matters">
+    At 300 problems with pattern mastery, you can clear most SWE coding rounds. Beyond 300, returns diminish &mdash; this week is about consolidation and timed practice, not new patterns.
+  </div>
+  <div class="sub-label">What to do</div>
+  <ul>
+    <li>Complete NeetCode 250 if not already done (you should be close given 230+ already solved)</li>
+    <li>2 timed mocks per week: 45 minutes, no hints, no AI assistance</li>
+    <li>Focus remaining problems on DP, graphs, and tries &mdash; the patterns most commonly missed</li>
+    <li>In every mock, verbalize your approach before writing code &mdash; this is what's actually being evaluated</li>
+  </ul>
+</div>
+
+<div class="skill-card">
+  <div class="skill-title">Behavioural interviews: STAR format</div>
+  <div class="skill-meta-row">
+    <span class="pill pill-gray">6 stories, prepared cold</span>
+  </div>
+  <div class="why-it-matters">
+    Most students skip this and lose offers in the final round despite acing the technical parts. STAR (Situation, Task, Action, Result) gives structure that's easy to follow under pressure.
+  </div>
+  <div class="sub-label">Prepare these 6 stories</div>
+  <ul>
+    <li>A time you owned a project end-to-end (use your capstone)</li>
+    <li>Debugging something that took multiple days (the RAG eval work from month 5 is a strong example)</li>
+    <li>Working with a team under pressure (hackathon or group project)</li>
+    <li>Learning something completely new, fast (e.g. picking up TypeScript or AWS)</li>
+    <li>A time you disagreed with an approach and how you handled it</li>
+    <li>A mistake you made and what you changed afterward</li>
+  </ul>
+  <div class="sub-label">Resources</div>
+  <ul class="resource-list">
+    <li><span class="res-name">"STAR Method" &mdash; Indeed Career Guide</span> &mdash; structure template</li>
+    <li><span class="res-name">Record yourself answering each story once &mdash; watch it back, note filler words and pacing</span></li>
+  </ul>
+</div>
+</div>
+
+<div class="goal-box">
+  <div class="goal-title">End of month 6 &mdash; checkpoint</div>
+  <div class="goal-desc">
+    2 merged open-source PRs in 1000+ star repositories. A chosen specialisation lane with initial skills built (model serving / Kafka+gRPC / Stripe+analytics depending on choice). Real users on at least one project (10+ signups, 3+ feedback items). 2 technical blog posts live and cross-posted. 300 DSA problems with pattern mastery. 6 STAR stories rehearsed and recorded.
+  </div>
+</div>
+
+</div>
+</body>
+</html>
